@@ -1,234 +1,900 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>신점</title>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>신점신</title>
+<meta name="description" content="신점신 - 사주, 궁합, 토정비결, 타로, 꿈해몽, 관상, 이름풀이, 띠운세">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Malgun Gothic',sans-serif;background:#f4f4f7;color:#151515}
-.wrap{max-width:520px;margin:auto;padding:0 14px 96px}
-.top{position:sticky;top:0;z-index:5;background:#0b0b10;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;margin:0 -14px}
-.top b{font-size:21px;letter-spacing:2px}.top button{background:none;border:0;color:#fff;font-size:20px}
-.hero{margin:14px 0;border-radius:22px;padding:24px 20px;color:#fff;background:radial-gradient(circle at 85% 15%,#ffd76a 0 34px,transparent 35px),radial-gradient(circle at 70% 80%,#7c3aed88,transparent 130px),linear-gradient(140deg,#111827,#3b0764 70%);box-shadow:0 10px 26px #0003}
-.hero .date{opacity:.9}.hero h1{font-size:31px;line-height:1.25;margin:14px 0 8px}.hero p{margin:0;opacity:.92;line-height:1.55}
-.scroll{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px}.scroll button{min-width:138px;text-align:left;border:0;border-radius:18px;padding:16px;background:#fff;box-shadow:0 3px 12px #0001;font-size:15px}
-.scroll b{display:block;font-size:17px;margin:8px 0 5px}.scroll span{color:#666;font-size:13px;line-height:1.45}
-.card{background:#fff;border-radius:20px;padding:20px;margin:14px 0;box-shadow:0 3px 14px #0001}
-.card h2{margin:0 0 6px;font-size:21px}.sub{color:#666;line-height:1.55;margin:0 0 14px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.grid button{border:1px solid #eee;background:#fff;border-radius:17px;padding:16px 4px 13px;font-weight:700;font-size:14px;box-shadow:0 2px 8px #0000000d}
-.grid .ic{display:block;font-size:34px;margin-bottom:8px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.grid4 button{padding:13px 2px;font-size:13px}.grid4 .ic{font-size:27px}
-label{display:block;font-weight:700;margin:14px 0 6px}input,select,textarea{width:100%;padding:14px;border:1px solid #ddd;border-radius:13px;font-size:16px;background:#fff}
-.row{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.btn{width:100%;padding:16px;border:0;border-radius:15px;margin-top:14px;font-size:16px;font-weight:800;color:#fff;background:linear-gradient(135deg,#b8860b,#e5b83b);box-shadow:0 6px 16px #b8860b44}
-.btn.dark{background:#15151c}.btn.light{background:#fff;color:#111;border:1px solid #ddd;box-shadow:none}
-.btn.kakao{background:#fee500;color:#111}.btn.naver{background:#03c75a}
-.out{line-height:1.75}.out h3{font-size:20px;margin:18px 0 6px}.out p{margin:8px 0}
-.score{display:inline-block;background:#fff7dd;border:1px solid #ecd27a;color:#8a6500;border-radius:999px;padding:6px 12px;font-weight:800}
-.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.pillars div{background:#15151c;color:#fff;border-radius:14px;padding:13px 4px;text-align:center}.pillars b{display:block;font-size:21px;margin-top:5px;color:#ffd76a}
-.bar{height:10px;background:#eee;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#b8860b,#ffd76a)}
-.oh{display:grid;grid-template-columns:34px 1fr 42px;gap:9px;align-items:center;margin:8px 0}
-.tag{display:inline-block;background:#f1efff;border-radius:999px;padding:8px 12px;margin:4px;font-weight:700}
-.deck{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.deck button{aspect-ratio:2/3;border-radius:10px;border:2px solid #c9a227;background:radial-gradient(circle at 50% 35%,#ffd76a 0 9px,transparent 10px),linear-gradient(160deg,#1e1b4b,#581c87);color:#ffd76a;font-size:19px}
-.deck button:disabled{opacity:.35}
-.tarot{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tarot div{background:#15151c;color:#fff;border-radius:16px;padding:16px 8px;text-align:center;min-height:150px}.tarot .big{font-size:42px}.tarot b{display:block;margin:9px 0 4px;color:#ffd76a}
-.face{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.face button{border:1px solid #eee;background:#fff;border-radius:14px;padding:11px 3px;font-size:12px;font-weight:700;line-height:1.4}.face .shape{display:block;font-size:25px;color:#b8860b;margin-top:7px}.face .feat{color:#b8860b;font-size:11px}
-.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid #e5e5e5;z-index:5}
-.tabs button{padding:11px 0 13px;border:0;background:#fff;font-weight:700;font-size:13px}.tabs span{display:block;font-size:21px;margin-bottom:2px}
-.hidden{display:none}.note{background:#f7f7fa;border-radius:13px;padding:13px;line-height:1.6;color:#444}
-</style></head><body><div class="wrap">
-<div class="top"><button onclick="go('menusCard')">☰</button><b>신점</b><div><button onclick="openPanel('notice')">🔔</button><button onclick="openPanel('setting')">⚙️</button></div></div>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#f3f3f6;color:#17171c}
+.wrap{max-width:540px;margin:0 auto;padding:0 14px 104px}
+.top{position:sticky;top:0;z-index:20;background:#0a0a0f;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:13px 16px;margin:0 -14px;box-shadow:0 2px 14px #0004}
+.top .logo{font-size:22px;font-weight:900;letter-spacing:5px}
+.top button{background:none;border:0;color:#fff;font-size:21px;cursor:pointer;padding:4px 6px}
+.datebar{display:flex;justify-content:space-between;align-items:center;background:#fff;margin:12px 0 0;padding:11px 14px;border-radius:14px;box-shadow:0 2px 10px #0000000d;font-size:13.5px}
+.datebar b{font-size:14.5px}.datebar span{color:#777}
+.hero{position:relative;overflow:hidden;margin:12px 0;border-radius:24px;padding:26px 22px 22px;color:#fff;background:radial-gradient(circle at 88% 12%,#ffe29a 0 30px,transparent 31px),radial-gradient(circle at 78% 88%,#8b5cf699,transparent 150px),radial-gradient(circle at 12% 95%,#ec489955,transparent 130px),linear-gradient(145deg,#10101c,#2e1065 62%,#4c1d95);box-shadow:0 14px 32px #2e106555}
+.hero:before{content:"✦  ✧   ✦";position:absolute;right:18px;top:52px;color:#ffe9a8;letter-spacing:8px;font-size:13px;opacity:.9}
+.hero .kicker{display:inline-block;background:#ffffff22;border:1px solid #ffffff44;padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700}
+.hero h1{font-size:32px;line-height:1.28;margin:16px 0 9px;font-weight:900}
+.hero p{margin:0;line-height:1.65;opacity:.94;font-size:14.5px}
+.hero .go{margin-top:18px;border:0;border-radius:999px;padding:13px 22px;font-size:15.5px;font-weight:900;color:#2e1065;background:linear-gradient(135deg,#ffe9a8,#f5c542);box-shadow:0 8px 20px #0005;cursor:pointer;font-family:inherit}
+.dots{margin-top:16px;letter-spacing:5px;font-size:11px;color:#ffffff99}.dots b{color:#ffd76a}
+.scroll{display:flex;gap:10px;overflow-x:auto;padding:3px 2px 12px;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+.scroll>button{min-width:150px;text-align:left;border:0;border-radius:19px;padding:17px 16px;background:#fff;box-shadow:0 4px 16px #00000012;cursor:pointer;font-family:inherit}
+.scroll b{display:block;font-size:17px;margin:9px 0 5px}.scroll span{color:#6b7280;font-size:13px;line-height:1.5;display:block}
+.scroll .em{font-size:30px}
+.card{background:#fff;border-radius:21px;padding:21px 19px;margin:14px 0;box-shadow:0 4px 18px #0000000f}
+.card h2{margin:0 0 6px;font-size:21px;letter-spacing:-.4px}
+.card h2 .more{float:right;font-size:13px;color:#8b5cf6;font-weight:700;cursor:pointer}
+.sub{color:#6b7280;line-height:1.6;margin:0 0 15px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.weather{display:flex;align-items:center;gap:10px;background:#fff;margin:0 -14px;padding:9px 16px;font-size:13px;color:#555;border-bottom:1px solid #eee}
+.weather b{color:#222}.weather .sp{flex:1}.weather button{background:none;border:0;font-size:18px;cursor:pointer}
+.pagetitle{display:flex;justify-content:space-between;align-items:flex-end;padding:18px 2px 4px}.pagetitle h1{margin:0;font-size:34px;font-weight:900}.pagetitle span{color:#666;font-size:14px}.pagetitle span b{color:#111}
+.hero2{background:linear-gradient(150deg,#3b82f6,#1d4ed8 60%,#1e40af)!important;box-shadow:0 14px 32px #1d4ed855!important}
+.hero2 .kicker{background:#0a0a0f;border-color:#0a0a0f}
+.hero2 .go{background:#fff;color:#1d4ed8}
+.char{position:absolute;right:16px;bottom:44px;font-size:74px;filter:drop-shadow(0 10px 14px #0005)}
+.grid button .ic{background:linear-gradient(140deg,#fef3c7,#fde68a)!important;font-size:27px}
+.lucklist{margin:6px 0 0;padding:0;list-style:none}.lucklist li{display:flex;justify-content:space-between;padding:12px 2px;border-bottom:1px solid #f0eef6;font-size:15px}.lucklist li b{color:#b8860b}
+.tabbar{grid-template-columns:repeat(5,1fr)!important}
+.grid button,.grid4 button{border:1px solid #f0eef6;background:linear-gradient(180deg,#fff,#faf9ff);border-radius:17px;padding:15px 2px 12px;font-weight:800;font-size:12.5px;cursor:pointer;font-family:inherit;box-shadow:0 2px 9px #0000000a;color:#222}
+.grid button:active,.grid4 button:active{transform:scale(.96)}
+.grid .ic,.grid4 .ic{display:flex;align-items:center;justify-content:center;width:46px;height:46px;margin:0 auto 8px;border-radius:50%;font-size:25px;background:linear-gradient(140deg,#ede9fe,#fce7f3)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.grid4 button{font-size:13px}
+.psych{min-width:168px!important;color:#fff}.psych span{color:#ffffffdd!important}
+.p1{background:linear-gradient(145deg,#7c3aed,#db2777)!important}.p2{background:linear-gradient(145deg,#0ea5e9,#2563eb)!important}.p3{background:linear-gradient(145deg,#f59e0b,#ef4444)!important}.p4{background:linear-gradient(145deg,#059669,#0d9488)!important}.p5{background:linear-gradient(145deg,#334155,#7c3aed)!important}
+.balls{display:flex;gap:8px;justify-content:center;margin:18px 0 6px;flex-wrap:wrap}
+.ball{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:17px;box-shadow:inset -5px -7px 12px #0003,0 5px 12px #0002}
+.b0{background:radial-gradient(circle at 32% 28%,#fde68a,#f59e0b)}.b1{background:radial-gradient(circle at 32% 28%,#93c5fd,#2563eb)}.b2{background:radial-gradient(circle at 32% 28%,#fca5a5,#dc2626)}.b3{background:radial-gradient(circle at 32% 28%,#c4b5fd,#7c3aed)}.b4{background:radial-gradient(circle at 32% 28%,#6ee7b7,#059669)}.b5{background:radial-gradient(circle at 32% 28%,#f9a8d4,#db2777)}
+.btn{display:block;width:100%;border:0;border-radius:15px;padding:16px;font-size:16.5px;font-weight:900;color:#fff;background:linear-gradient(135deg,#7c3aed,#db2777);box-shadow:0 9px 22px #7c3aed44;cursor:pointer;font-family:inherit;margin-top:14px}
+.btn.gold{background:linear-gradient(135deg,#b8860b,#f5c542);color:#3a2a00;box-shadow:0 9px 22px #b8860b44}
+.btn.ghost{background:#f1eefb;color:#5b21b6;box-shadow:none}
+.btn:active{transform:scale(.985)}
+label{display:block;font-weight:800;margin:16px 0 7px;font-size:14.5px}
+input,select,textarea{width:100%;border:1.5px solid #e5e2f2;border-radius:13px;padding:14px;font-size:16px;background:#fbfbfe;font-family:inherit;color:#17171c}
+input:focus,select:focus,textarea:focus{outline:2px solid #a78bfa;border-color:transparent}
+.row{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:9px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.seg button{border:1.5px solid #e5e2f2;background:#fbfbfe;border-radius:13px;padding:14px;font-size:15.5px;font-weight:800;cursor:pointer;font-family:inherit}
+.seg button.on{background:#ede9fe;border-color:#7c3aed;color:#5b21b6}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags button{border:1px solid #e9e4fb;background:#f6f3ff;color:#5b21b6;border-radius:999px;padding:9px 15px;font-weight:700;cursor:pointer;font-family:inherit;font-size:14px}
+.view{display:none}.view.on{display:block;animation:fade .25s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.back{background:none;border:0;font-size:15px;font-weight:800;color:#5b21b6;cursor:pointer;padding:16px 2px 2px;font-family:inherit}
+.steps{display:flex;gap:6px;margin:14px 0 4px}.steps i{flex:1;height:6px;border-radius:99px;background:#e5e2f2}.steps i.on{background:linear-gradient(90deg,#7c3aed,#db2777)}
+.stepn{color:#8b5cf6;font-weight:900;font-size:13px;letter-spacing:1px}
+.bigq{font-size:25px;font-weight:900;line-height:1.4;margin:10px 0 6px}
+.hint{color:#8a8a96;font-size:13.5px;line-height:1.6}
+.score{display:flex;align-items:center;gap:16px;background:linear-gradient(140deg,#1e1b3a,#4c1d95);color:#fff;border-radius:19px;padding:20px;margin:14px 0}
+.score .num{font-size:46px;font-weight:900;color:#ffd76a;line-height:1}
+.score p{margin:4px 0 0;line-height:1.55;opacity:.93;font-size:14px}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.pillar{background:#17142b;color:#fff;border-radius:16px;padding:15px 4px;text-align:center}
+.pillar small{color:#c4b5fd;font-weight:700}.pillar b{display:block;font-size:27px;margin:7px 0 3px}.pillar span{font-size:12px;opacity:.85}
+.bar{margin:11px 0}.bar .lab{display:flex;justify-content:space-between;font-size:13.5px;font-weight:700;margin-bottom:5px}
+.bar .track{height:11px;background:#efedf7;border-radius:99px;overflow:hidden}.bar .fill{height:100%;border-radius:99px}
+.sec{border-top:1px solid #f0eef6;padding:17px 0 4px}
+.sec h3{margin:0 0 8px;font-size:17.5px}.sec p{margin:0 0 11px;line-height:1.78;color:#33333d;font-size:15px}
+.months{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.month{background:#faf9ff;border:1px solid #efeafd;border-radius:15px;padding:14px}.month b{font-size:15px}.month .ms{float:right;color:#7c3aed;font-weight:900}
+.month p{margin:8px 0 0;font-size:13.5px;line-height:1.65;color:#444}
+.deck{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.tcard{aspect-ratio:2/3.1;border-radius:13px;border:2px solid #d8b45a;background:radial-gradient(circle at 50% 42%,#5b21b6 0 26%,transparent 27%),repeating-linear-gradient(45deg,#1e1b3a 0 9px,#2a2450 9px 18px);color:#ffd76a;display:flex;align-items:center;justify-content:center;font-size:27px;cursor:pointer;box-shadow:0 7px 16px #0003;transition:.2s}
+.tcard:active{transform:translateY(-4px)}.tcard.picked{opacity:.25;pointer-events:none}
+.reveal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.rcard{aspect-ratio:2/3.25;border-radius:14px;padding:10px 6px;text-align:center;color:#fff;box-shadow:0 10px 22px #0004;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:2px solid #e7c873}
+.rcard .sym{font-size:44px;line-height:1}.rcard b{font-size:15px}.rcard small{opacity:.9;font-size:11.5px}
+.slot{aspect-ratio:2/3.25;border:2px dashed #c9c2e8;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#9a93bd;font-weight:800;font-size:13.5px;background:#faf9ff;text-align:center;padding:6px}
+.faces{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:14px 0}
+.facebtn{border:1.5px solid #efeafd;background:#fff;border-radius:15px;padding:12px 3px 9px;cursor:pointer;font-family:inherit;text-align:center}
+.facebtn.on{border-color:#b8860b;background:#fffaf0}
+.face{margin:0 auto 8px;background:linear-gradient(180deg,#ffe3c2,#ffd2a8);border:2px solid #d99a5b;position:relative}
+.face:after{content:"•  •";position:absolute;left:0;right:0;top:38%;font-size:11px;color:#5b3a1e;letter-spacing:2px}
+.f0{width:34px;height:58px;border-radius:48% 48% 46% 46%/38% 38% 62% 62%}
+.f1{width:44px;height:50px;border-radius:42% 42% 30% 30%/34% 34% 40% 40%}
+.f2{width:44px;height:52px;border-radius:50% 50% 38% 38%/42% 42% 62% 62%}
+.f3{width:46px;height:50px;border-radius:50%}
+.f4{width:42px;height:54px;border-radius:48% 48% 48% 48%/30% 30% 70% 70%}
+.facebtn b{font-size:11.5px;display:block;line-height:1.35}
+.facebtn .feat{font-size:10.5px;color:#b8860b;line-height:1.45;display:block;margin-top:4px}
+.facebtn .shape{font-size:19px;color:#7c3aed;display:block;margin-top:5px;min-height:23px}
+.zgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.zgrid button{border:1.5px solid #efeafd;background:#fff;border-radius:15px;padding:14px 2px;font-size:22px;cursor:pointer;font-family:inherit}
+.zgrid button b{display:block;font-size:13px;margin-top:5px}.zgrid button.on{border-color:#7c3aed;background:#f3efff}
+.qbtns{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.qbtns button{border:1.5px solid #efeafd;background:#faf9ff;border-radius:14px;padding:15px 8px;font-weight:800;cursor:pointer;font-family:inherit;font-size:14.5px}
+.login{display:block;width:100%;border:0;border-radius:14px;padding:16px;font-size:16px;font-weight:900;cursor:pointer;margin-top:11px;font-family:inherit}
+.lnaver{background:#03c75a;color:#fff}.lkakao{background:#fee500;color:#191919}.lgoogle{background:#fff;color:#222;border:1.5px solid #ddd}
+.listbtn{display:flex;justify-content:space-between;align-items:center;width:100%;border:0;border-bottom:1px solid #f0eef6;background:#fff;padding:17px 4px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;text-align:left}
+.listbtn span{color:#bbb}
+.tabbar{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:540px;background:#fffffff2;backdrop-filter:blur(10px);border-top:1px solid #e8e6f2;display:grid;grid-template-columns:repeat(4,1fr);z-index:30;padding-bottom:env(safe-area-inset-bottom)}
+.tabbar button{background:none;border:0;padding:10px 0 12px;font-size:12px;font-weight:800;color:#8a8a96;cursor:pointer;font-family:inherit}
+.tabbar button .ti{display:block;font-size:23px;margin-bottom:3px}
+.tabbar button.on{color:#6d28d9}
+.foot{text-align:center;color:#a3a3ad;font-size:12.5px;line-height:1.8;padding:22px 0 6px}
+.toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%) translateY(20px);background:#17142bee;color:#fff;padding:13px 20px;border-radius:999px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%)}
+@media(max-width:380px){.grid button{font-size:11.5px}.hero h1{font-size:28px}.faces{gap:5px}}
+</style></head><body>
+<div class="wrap">
+<div class="weather"><span>📍 <b>서울</b></span><span>미세먼지 보통</span><span class="sp"></span><b id="temp">6℃</b><button onclick="show('all')" aria-label="검색">🔍</button><button onclick="show('my')" aria-label="내 정보">👤</button></div>
 
-<section class="hero"><div class="date" id="today"></div><h1>오늘의 기운을<br>먼저 살펴보세요</h1><p id="heroLine"></p></section>
-<div class="scroll" id="heroCards"></div>
+<main id="v-home" class="view on">
+<div class="pagetitle"><h1>운세</h1><span>선택 <b id="who">게스트님</b></span></div><div class="datebar"><b id="today"></b><span id="ganji"></span></div>
+<section class="hero hero2"><div class="char">🔮</div><span class="kicker">운세</span>
+<h1>소름 돋는<br>미래 예측</h1>
+<p id="heroDate"></p><p>매일 달라지는 심리풀이와 오늘의 기운을 먼저 살펴보세요.</p>
+<button class="go" onclick="openMenu('today')">오늘의 운세 보기</button>
+<div class="dots"><b>●</b> ○ ○ ○</div></section>
+<div class="scroll" id="dayCards"></div>
+<section class="card"><h2>소름 돋는 미래 예측</h2><p class="sub"><b style="color:#b8860b">가장 정확한 사주 풀이</b> · 사주정보를 한 번 넣으면 모든 메뉴에서 이어서 볼 수 있어요.</p>
+<div class="grid" id="menuGrid"></div></section>
+<section class="card"><h2><span id="psychDate"></span><br>매일 달라지는 심리풀이 <span class="more" onclick="openMenu('psych')">전체보기 ›</span></h2>
+<p class="sub">오늘 마음에 걸리는 주제를 골라 보세요.</p>
+<div class="scroll" id="psychCards"></div></section>
+<section class="card"><h2>신점신 추천</h2><p class="sub">많이 찾는 풀이를 모았어요.</p>
+<div class="grid4" id="recGrid"></div></section>
+<section class="card" style="text-align:center"><h2>🍀 행운의 번호</h2>
+<p class="sub">내 인생을 바꿔줄 6개의 숫자</p>
+<div class="balls" id="balls"></div>
+<button class="btn gold" onclick="lucky()">행운의 번호 뽑기</button></section>
+<section class="card"><h2>궁합 파헤치기</h2><p class="sub">두 사람의 기운이 어떻게 맞물리는지 살펴보세요.</p>
+<div class="grid4">
+<button onclick="openMenu('couple')"><span class="ic">💑</span>짝궁합</button>
+<button onclick="openMenu('couple')"><span class="ic">💞</span>정통궁합</button>
+<button onclick="openMenu('love')"><span class="ic">💘</span>연애운</button>
+<button onclick="openMenu('zodiac')"><span class="ic">🐲</span>띠운세</button>
+</div></section>
+<section class="card"><h2>꿈해몽</h2><p class="sub">어젯밤 꿈에 나온 것을 눌러 보세요.</p>
+<div class="tags" id="dreamTags"></div>
+<button class="btn ghost" onclick="openMenu('dream')">꿈 직접 입력하기</button></section>
+<section class="card"><h2>액운 방지</h2><p class="sub">손쉽게 행운을 얻는 방법</p>
+<ul class="lucklist">
+<li><span>🍀 행운의 번호</span><b onclick="lucky();window.scrollTo(0,0)">뽑기 ›</b></li>
+<li><span>🌟 천생복덕운</span><b onclick="genericResult('cheonsaeng')">보기 ›</b></li>
+<li><span>🧿 살풀이</span><b onclick="genericResult('salpuri')">보기 ›</b></li>
+<li><span>🪬 행운의 부적</span><b onclick="genericResult('amulet')">뽑기 ›</b></li>
+<li><span>🚚 이사택일</span><b onclick="genericResult('moving')">보기 ›</b></li>
+<li><span>🛡️ 액운 방지법</span><b onclick="genericResult('aekun')">보기 ›</b></li>
+</ul></section>
+<section class="card"><h2>취업과 진로</h2><p class="sub">일과 진로의 방향을 살펴보세요.</p>
+<div class="grid4">
+<button onclick="genericResult('career')"><span class="ic">💼</span>취업 운세</button>
+<button onclick="openMenu('consult')"><span class="ic">💬</span>1:1 상담</button>
+<button onclick="genericResult('cookie')"><span class="ic">🥠</span>포춘쿠키</button>
+<button onclick="openMenu('tarot')"><span class="ic">🃏</span>타로</button>
+</div></section>
+<section class="card"><h2>타고난 운명</h2><p class="sub">태어난 순간에 담긴 기운을 읽어 드려요.</p>
+<div class="grid4">
+<button onclick="openMenu('zodiac')"><span class="ic">🐯</span>띠 운세</button>
+<button onclick="genericResult('star')"><span class="ic">♈</span>별자리 운세</button>
+<button onclick="genericResult('season')"><span class="ic">🍂</span>태어난 계절운</button>
+<button onclick="genericResult('birthfortune')"><span class="ic">🎂</span>생년월일 운세</button>
+<button onclick="genericResult('pastlife')"><span class="ic">🕯️</span>전생운</button>
+<button onclick="genericResult('birthstone')"><span class="ic">💎</span>탄생석</button>
+<button onclick="openMenu('name')"><span class="ic">✍️</span>이름풀이</button>
+<button onclick="openMenu('face')"><span class="ic">🪞</span>관상</button>
+</div></section>
+<div class="foot">신점신<br>사주 · 궁합 · 토정비결 · 타로 · 꿈해몽 · 관상</div>
+</main>
 
-<section class="card" id="menusCard"><h2>운세 메뉴</h2><p class="sub">궁금한 운세를 눌러 보세요. 저장한 사주정보에 따라 풀이가 달라집니다.</p><div class="grid" id="menus"></div></section>
+<!-- 사주정보 입력 -->
+<section id="v-input" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card">
+<div class="stepn" id="stepN">STEP 1 / 4</div>
+<div class="steps" id="stepBar"><i class="on"></i><i></i><i></i><i></i></div>
 
-<section class="card" id="inputCard"><h2>사주정보 입력</h2><p class="sub">한 번 저장하면 다른 메뉴에서도 그대로 이어서 볼 수 있어요.</p>
-<label>이름</label><input id="fName" placeholder="이름을 적어 주세요" maxlength="10">
-<label>태어난 날</label><div class="row"><select id="fYear"></select><select id="fMonth"></select><select id="fDay"></select></div>
-<div class="row2"><div><label>달력</label><select id="fCal"><option>양력</option><option>음력</option></select></div>
-<div><label>성별</label><select id="fSex"><option>여자</option><option>남자</option></select></div></div>
-<label>태어난 시간</label><select id="fHour"></select>
-<button class="btn" onclick="saveSaju()">저장하고 내 사주 보기</button>
-<div class="out" id="sajuOut"></div></section>
+<div class="istep" id="is1">
+<div class="bigq">어떤 이름으로<br>불러 드릴까요?</div>
+<p class="hint">이름은 풀이를 부를 때만 써요.</p>
+<label>이름</label><input id="inName" maxlength="10" placeholder="이름을 입력하세요">
+<button class="btn" onclick="nextStep(2)">다음</button></div>
 
-<section class="card"><h2>신점 추천</h2><p class="sub">자주 찾는 풀이를 모았어요.</p><div class="grid grid4" id="recs"></div></section>
+<div class="istep" id="is2" style="display:none">
+<div class="bigq">태어난 날을<br>알려 주세요</div>
+<p class="hint">사주분석은 만 나이로 적용돼요.</p>
+<label>양력 / 음력</label>
+<div class="seg" id="calSeg"><button class="on" data-v="양력" onclick="segPick(this)">양력</button><button data-v="음력" onclick="segPick(this)">음력</button></div>
+<label>생년월일</label>
+<div class="row"><select id="inY"></select><select id="inM"></select><select id="inD"></select></div>
+<button class="btn" onclick="nextStep(3)">다음</button>
+<button class="btn ghost" onclick="nextStep(1)">이전</button></div>
 
-<section class="card hidden" id="panel"><h2 id="panelTitle"></h2><div id="panelBody" class="out"></div></section>
+<div class="istep" id="is3" style="display:none">
+<div class="bigq">성별을<br>골라 주세요</div>
+<p class="hint">대운의 시기는 성별에 따라 달라요!</p>
+<label>성별</label>
+<div class="seg" id="genSeg"><button class="on" data-v="여자" onclick="segPick(this)">여자</button><button data-v="남자" onclick="segPick(this)">남자</button></div>
+<button class="btn" onclick="nextStep(4)">다음</button>
+<button class="btn ghost" onclick="nextStep(2)">이전</button></div>
 
-<section class="card"><h2>행운의 번호</h2><p class="sub">오늘의 기운으로 뽑는 여섯 숫자예요.</p><h2 id="nums"></h2><button class="btn dark" onclick="drawNums()">새로 뽑기</button></section>
+<div class="istep" id="is4" style="display:none">
+<div class="bigq">태어난 시간을<br>알려 주세요</div>
+<p class="hint">모르면 아래에서 시간 모름을 고르세요. 시간 없이도 풀이는 볼 수 있어요.</p>
+<label>태어난 시간</label><select id="inH"></select>
+<button class="btn gold" onclick="saveProfile()">사주 보기</button>
+<button class="btn ghost" onclick="nextStep(3)">이전</button></div>
+</div></section>
+
+<!-- 결과 -->
+<section id="v-result" class="view">
+<button class="back" onclick="show('home')">‹ 홈으로</button>
+<div id="resultBox"></div>
+</section>
+
+<!-- 궁합 입력 -->
+<section id="v-couple" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>💑 궁합</h2><p class="sub">상대방의 태어난 날을 넣어 주세요. 내 정보는 저장된 것을 써요.</p>
+<label>상대방 이름</label><input id="cpName" maxlength="10" placeholder="상대방 이름">
+<label>상대방 생년월일</label>
+<div class="row"><select id="cpY"></select><select id="cpM"></select><select id="cpD"></select></div>
+<button class="btn" onclick="coupleResult()">궁합 보기</button></div>
+<div id="coupleBox"></div></section>
+
+<!-- 타로 -->
+<section id="v-tarot" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>🃏 타로</h2><p class="sub">마음속 질문을 떠올리고, 끌리는 카드를 3장 골라 주세요. 과거 · 현재 · 미래 순서로 열려요.</p>
+<label>질문</label><input id="tq" placeholder="예: 올해 이직해도 될까요?">
+<div class="reveal" id="tSlots"><div class="slot">과거</div><div class="slot">현재</div><div class="slot">미래</div></div>
+<div class="deck" id="deck"></div>
+<button class="btn ghost" onclick="tarotReset()">카드 다시 섞기</button></div>
+<div id="tarotBox"></div></section>
+
+<!-- 꿈해몽 -->
+<section id="v-dream" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>🌙 꿈해몽</h2><p class="sub">꿈에 나온 것을 한 단어로 넣어 보세요. 예: 뱀, 돈, 물, 이빨, 돼지, 용</p>
+<label>꿈 내용</label><input id="dreamIn" placeholder="꿈에 나온 것을 입력하세요">
+<div class="tags" id="dreamTags2" style="margin-top:14px"></div>
+<button class="btn" onclick="dreamResult()">꿈 풀이 보기</button></div>
+<div id="dreamBox"></div></section>
+
+<!-- 관상 -->
+<section id="v-face" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>🪞 관상</h2><p class="sub">내 얼굴형과 가장 가까운 것을 골라 주세요.</p>
+<div class="faces" id="faceGrid"></div></div>
+<div id="faceBox"></div></section>
+
+<!-- 이름풀이 -->
+<section id="v-name" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>✍️ 이름풀이</h2><p class="sub">이름 한 자 한 자의 획수와 기운을 읽어 드려요.</p>
+<label>이름</label><input id="nameIn" maxlength="8" placeholder="이름을 입력하세요">
+<button class="btn" onclick="nameResult()">이름 풀이 보기</button></div>
+<div id="nameBox"></div></section>
+
+<!-- 띠운세 -->
+<section id="v-zodiac" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>🐲 띠운세</h2><p class="sub">내 띠를 골라 주세요.</p>
+<div class="zgrid" id="zGrid"></div></div>
+<div id="zBox"></div></section>
+
+<!-- 심리풀이 -->
+<section id="v-psych" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>🧠 심리풀이</h2><p class="sub">주제를 고르고, 마음이 가는 답을 눌러 보세요.</p>
+<div id="psychBox"></div></div></section>
+
+<!-- 지정일 -->
+<section id="v-pickday" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>📅 지정일 운세</h2><p class="sub">궁금한 날짜를 골라 주세요. 중요한 약속이나 시험, 계약 날짜를 미리 살펴보기 좋아요.</p>
+<label>날짜</label><input type="date" id="pickDate">
+<button class="btn" onclick="pickDayResult()">그날 운세 보기</button></div>
+<div id="pickBox"></div></section>
+
+<!-- 상담 -->
+<section id="v-consult" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>💬 상담</h2><p class="sub">궁금한 주제를 누르면 내 사주에 맞춰 자세히 풀어 드려요.</p>
+<div class="qbtns">
+<button onclick="consultResult('올해')">올해 운세</button>
+<button onclick="consultResult('돈')">돈·재물</button>
+<button onclick="consultResult('연애')">연애·결혼</button>
+<button onclick="consultResult('직업')">직업·사업</button>
+<button onclick="consultResult('건강')">건강</button>
+<button onclick="consultResult('조심')">조심할 점</button>
 </div>
-<nav class="tabs"><button onclick="go('menusCard')"><span>🏠</span>홈</button><button onclick="go('menusCard')"><span>🔮</span>운세</button><button onclick="openPanel('consult')"><span>💬</span>상담</button><button onclick="openPanel('my')"><span>👤</span>마이</button></nav>
+<label>직접 물어보기</label><textarea id="consultQ" rows="3" placeholder="고민을 적어 주세요"></textarea>
+<button class="btn" onclick="consultResult('자유')">상담 받기</button></div>
+<div id="consultBox"></div></section>
 
+<!-- 전체보기 / 운세 탭 -->
+<section id="v-all" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>전체 운세</h2><p class="sub">모든 풀이를 한곳에 모았어요.</p><div id="allList"></div></div>
+</section>
+
+<!-- 마이 -->
+<section id="v-my" class="view">
+<button class="back" onclick="show('home')">‹ 돌아가기</button>
+<div class="card"><h2>👤 마이</h2><div id="myBox"></div>
+<button class="btn ghost" onclick="editProfile()">사주정보 다시 입력하기</button></div>
+<div class="card"><h2>간편 로그인</h2><p class="sub">로그인하면 다른 기기에서도 내 풀이를 이어서 볼 수 있어요.</p>
+<button class="login lnaver" onclick="loginNote('네이버')">네이버로 로그인</button>
+<button class="login lkakao" onclick="loginNote('카카오톡')">카카오톡으로 로그인</button>
+<button class="login lgoogle" onclick="loginNote('구글')">구글로 로그인</button>
+<p class="hint" style="margin-top:14px">지금은 로그인 연결 준비 중이에요. 연결이 끝나면 이 버튼으로 바로 로그인할 수 있어요.</p></div>
+</section>
+</div>
+
+<nav class="tabbar">
+<button id="tab-home" class="on" onclick="show('home')"><span class="ti">🔮</span>신점신</button>
+<button id="tab-sinnyeon" onclick="openMenu('sinnyeon')"><span class="ti">🎆</span>2027년 운세</button>
+<button id="tab-tarot" onclick="openMenu('tarot')"><span class="ti">🃏</span>타로</button>
+<button id="tab-consult" onclick="openMenu('consult')"><span class="ti">💬</span>상담</button>
+<button id="tab-shop" onclick="toast('신점신몰 준비 중이에요. 곧 만나요!')"><span class="ti">🛍️</span>신점신몰</button>
+</nav>
+<div class="toast" id="toast"></div>
 <script>
-const $=id=>document.getElementById(id);
-const stems=['갑','을','병','정','무','기','경','신','임','계'],branches=['자','축','인','묘','진','사','오','미','신','유','술','해'];
-const ohNames=['목','화','토','금','수'],ohOfStem=[0,0,1,1,2,2,3,3,4,4],ohOfBranch=[4,2,0,0,2,1,1,2,3,3,2,4];
-const animals=['쥐','소','호랑이','토끼','용','뱀','말','양','원숭이','닭','개','돼지'];
-function seedOf(s){let h=2166136261;for(const c of String(s)){h^=c.codePointAt(0);h=Math.imul(h,16777619)}return h>>>0}
-function rnd(seed){let x=seed||1;return()=>{x^=x<<13;x^=x>>>17;x^=x<<5;x>>>=0;return x/4294967296}}
-function pick(r,arr){return arr[Math.floor(r()*arr.length)]}
-function profile(){try{return JSON.parse(localStorage.getItem('sinjeom')||'null')}catch(e){return null}}
-function baseSeed(extra){const p=profile()||{};const d=new Date();return seedOf([p.n||'',p.y||1990,p.m||1,p.d||1,p.h||-1,d.getFullYear(),d.getMonth(),d.getDate(),extra].join('|'))}
-function score(extra,lo,hi){const r=rnd(baseSeed(extra));return lo+Math.floor(r()*(hi-lo+1))}
-function go(id){$(id).scrollIntoView({behavior:'smooth'})}
-function showPanel(title,html){$('panelTitle').textContent=title;$('panelBody').innerHTML=html;$('panel').classList.remove('hidden');go('panel')}
-
-/* 날짜·히어로 */
-const now=new Date(),week=['일','월','화','수','목','금','토'];
-$('today').textContent=now.getFullYear()+'년 '+(now.getMonth()+1)+'월 '+now.getDate()+'일 '+week[now.getDay()]+'요일';
-const dayIdx=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000);
-const todayGanzi=stems[(dayIdx+54)%10]+branches[(dayIdx+54)%12];
-$('heroLine').textContent='오늘은 '+todayGanzi+'일이에요. 서두르기보다 흐름을 읽고 움직이면 좋은 날입니다.';
-$('heroCards').innerHTML=[['☀️','오늘의 운세','today','오늘 하루의 흐름'],['🌙','내일의 운세','tomorrow','미리 보는 내일'],['📅','지정일 운세','pickday','궁금한 날을 골라 보기'],['💗','연애운','love','마음이 닿는 시기']].map(c=>'<button onclick="openMenu(\''+c[2]+'\')">'+c[0]+'<b>'+c[1]+'</b><span>'+c[3]+'</span></button>').join('');
-
-/* 메뉴 */
-const MENUS=[['newyear','🌅','신년운세'],['tojeong','📜','토정비결'],['saju','☯️','정통사주'],['today','☀️','오늘의 운세'],['tomorrow','🌙','내일의 운세'],['pickday','📅','지정일 운세'],['face','👤','관상'],['psy','💭','심리풀이'],['compat','💞','짝궁합']];
-const RECS=[['saju','☯️','사주'],['compat','💞','궁합'],['tojeong','📜','토정비결'],['tarot','🃏','타로'],['dream','🌙','꿈해몽'],['face','👤','관상'],['name','✍️','이름풀이'],['tti','🐯','띠운세']];
-$('menus').innerHTML=MENUS.map(m=>'<button onclick="openMenu(\''+m[0]+'\')"><span class="ic">'+m[1]+'</span>'+m[2]+'</button>').join('');
-$('recs').innerHTML=RECS.map(m=>'<button onclick="openMenu(\''+m[0]+'\')"><span class="ic">'+m[1]+'</span>'+m[2]+'</button>').join('');
-
-/* 입력 칸 */
-function fill(sel,items,val){sel.innerHTML=items.map(i=>'<option value="'+i[0]+'">'+i[1]+'</option>').join('');if(val!==undefined)sel.value=val}
-fill($('fYear'),Array.from({length:97},(_,i)=>[2026-i,(2026-i)+'년']),1990);
-fill($('fMonth'),Array.from({length:12},(_,i)=>[i+1,(i+1)+'월']),1);
-fill($('fDay'),Array.from({length:31},(_,i)=>[i+1,(i+1)+'일']),1);
-fill($('fHour'),[[-1,'태어난 시간 모름']].concat(branches.map((b,i)=>[i,b+'시 ('+(i*2)+'시 전후)'])),-1);
-const saved=profile();
-if(saved){$('fName').value=saved.n||'';$('fYear').value=saved.y;$('fMonth').value=saved.m;$('fDay').value=saved.d;$('fHour').value=saved.h;$('fCal').value=saved.cal||'양력';$('fSex').value=saved.sex||'여자'}
-
+var STEMS=['갑','을','병','정','무','기','경','신','임','계'];
+var BRANCHES=['자','축','인','묘','진','사','오','미','신','유','술','해'];
+var ANIMALS=['쥐','소','호랑이','토끼','용','뱀','말','양','원숭이','닭','개','돼지'];
+var ANIMAL_EM=['🐭','🐮','🐯','🐰','🐲','🐍','🐴','🐑','🐵','🐔','🐶','🐷'];
+var ELS=['목','화','토','금','수'];
+var EL_COLOR={목:'#22c55e',화:'#ef4444',토:'#d97706',금:'#a8a29e',수:'#3b82f6'};
+var STEM_EL=[0,0,1,1,2,2,3,3,4,4];
+var BR_EL=[4,2,0,0,2,1,1,2,3,3,2,4];
+var STEM_INFO=[
+{t:'큰 나무',d:'곧게 뻗는 큰 나무의 기운이에요. 목표가 서면 흔들림 없이 밀고 나가는 힘이 강하고, 남 밑에 있기보다 스스로 판을 짜는 자리에서 빛이 나요. 자존심이 세서 굽히기 어려워 보이지만, 한번 마음먹은 일은 끝을 보는 끈기가 재물과 명예를 함께 끌어옵니다.'},
+{t:'풀과 꽃',d:'부드럽게 휘어지며 자라는 풀과 꽃의 기운이에요. 사람을 살피는 눈이 밝고 분위기를 읽는 감각이 뛰어나, 어디서든 미움받지 않고 자리를 잡아요. 겉은 유연하지만 속은 질겨서, 포기하지 않고 버티는 동안 기회가 슬며시 찾아오는 타입이에요.'},
+{t:'태양',d:'세상을 비추는 태양의 기운이에요. 밝고 솔직해서 사람이 모이고, 숨기는 것보다 드러낼 때 운이 트여요. 열정이 큰 만큼 식는 것도 빠를 수 있으니, 시작의 기세를 끝까지 이어 갈 장치만 만들면 크게 성공할 그릇이에요.'},
+{t:'촛불과 등불',d:'어둠을 밝히는 등불의 기운이에요. 섬세하고 따뜻해서 가까운 사람을 챙기는 마음이 깊고, 한 가지에 몰입하면 남들이 못 보는 결까지 읽어 내요. 감정의 파도가 있을 때 결정만 미루면, 그 섬세함이 곧 실력이 되고 돈이 됩니다.'},
+{t:'큰 산과 대지',d:'묵직한 산과 너른 대지의 기운이에요. 쉽게 흔들리지 않고 한번 맡은 일은 책임지고 마무리해서, 주변에서 믿고 맡기는 사람이 돼요. 변화가 느려 답답해 보여도, 쌓인 신뢰가 중년 이후 큰 재물로 돌아오는 전형적인 대기만성형이에요.'},
+{t:'논밭의 흙',d:'곡식을 키워 내는 논밭 흙의 기운이에요. 실속을 챙기는 감각이 좋고 사람을 품어 주는 포용력이 있어서, 조직 안에서 없어서는 안 될 사람이 돼요. 남의 일까지 떠안는 버릇만 줄이면, 모으는 돈이 새지 않고 차곡차곡 불어납니다.'},
+{t:'쇠와 바위',d:'단단한 쇠와 바위의 기운이에요. 결단이 빠르고 맺고 끊음이 분명해서, 어려운 결정이 필요한 자리에서 진가가 드러나요. 말 한마디가 날카롭게 들릴 수 있으니 부드럽게 다듬으면, 실력에 인복까지 더해져 크게 쓰이는 사람이 됩니다.'},
+{t:'보석',d:'다듬어진 보석의 기운이에요. 예민한 감각과 높은 기준 덕분에 완성도 있는 일을 만들어 내고, 남이 흉내 내기 어려운 자기만의 색이 있어요. 스스로를 몰아붙이는 마음만 내려놓으면, 그 빛이 돈과 사람을 함께 불러 모읍니다.'},
+{t:'큰 강과 바다',d:'넓게 흐르는 강과 바다의 기운이에요. 생각이 깊고 판을 크게 보는 눈이 있어서, 작은 일에 매달리기보다 흐름을 바꿀 때 크게 벌어요. 방향만 정해지면 거침없이 나아가니, 한 가지 목표에 물을 몰아주는 시기가 인생의 전환점이 됩니다.'},
+{t:'비와 이슬',d:'조용히 스며드는 비와 이슬의 기운이에요. 관찰력이 뛰어나고 아이디어가 샘솟듯 떠올라, 기획하고 설계하는 일에서 강해요. 겉으로 드러나지 않아도 속으로 준비가 단단한 타입이라, 때가 오면 누구보다 빠르게 치고 나갑니다.'}];
+var EL_STRONG={목:'성장하고 뻗어 나가려는 힘이 강해요. 새 일을 벌이고 사람을 키우는 데서 운이 열리니, 가만히 지키기보다 한 걸음 내딛을 때 돈이 따라옵니다.',
+화:'표현하고 드러내는 힘이 강해요. 이름이 알려질수록 기회가 늘어나니, 잘하는 것을 숨기지 말고 보여 주는 것이 개운법이에요.',
+토:'중심을 잡고 쌓아 가는 힘이 강해요. 부동산이나 오래 묵히는 자산과 인연이 깊고, 꾸준함이 곧 재물이 되는 구조예요.',
+금:'맺고 끊는 힘과 완성도가 강해요. 전문 기술이나 자격으로 몸값을 올리는 길이 열려 있고, 정리정돈이 곧 운을 부릅니다.',
+수:'흐르고 모으는 지혜의 힘이 강해요. 정보와 사람을 연결하는 일에서 돈이 생기고, 이동이 많을수록 운도 함께 움직여요.'};
+var EL_WEAK={목:'시작의 힘이 조금 약한 편이라, 결정을 미루다 기회를 놓치기 쉬워요. 작은 것부터 바로 시작하는 습관이 부족한 기운을 채워 줘요.',
+화:'드러내는 힘이 약해 실력에 비해 알려지지 않을 수 있어요. 밝은 색 옷과 환한 조명, 먼저 인사하는 습관이 운을 끌어올려요.',
+토:'중심을 잡는 힘이 약해 마음이 자주 흔들릴 수 있어요. 생활 리듬을 일정하게 지키고 약속을 줄이는 것만으로 운이 안정돼요.',
+금:'마무리 짓는 힘이 약해 벌인 일이 늘어지기 쉬워요. 끝낼 날짜를 먼저 정해 두면 재물도 함께 모이기 시작해요.',
+수:'쉬고 채우는 힘이 약해 쉽게 지칠 수 있어요. 물을 가까이하고 충분히 자는 것이 돈보다 먼저 챙길 개운법이에요.'};
+var MENUS=[
+{id:'sinnyeon',ic:'🎆',n:'신년운세'},{id:'tojeong',ic:'📜',n:'토정비결'},{id:'saju',ic:'☯️',n:'정통사주'},
+{id:'today',ic:'☀️',n:'오늘의운세'},{id:'tomorrow',ic:'🌅',n:'내일의운세'},{id:'pickday',ic:'📅',n:'지정일운세'},
+{id:'face',ic:'🪞',n:'관상'},{id:'psych',ic:'🧠',n:'심리풀이'},{id:'couple',ic:'💑',n:'짝궁합'}];
+var REC=[
+{id:'saju',ic:'☯️',n:'사주'},{id:'couple',ic:'💑',n:'궁합'},{id:'tojeong',ic:'📜',n:'토정비결'},{id:'tarot',ic:'🃏',n:'타로'},
+{id:'dream',ic:'🌙',n:'꿈해몽'},{id:'face',ic:'🪞',n:'관상'},{id:'name',ic:'✍️',n:'이름풀이'},{id:'zodiac',ic:'🐲',n:'띠운세'}];
+var PSYCH=[
+{t:'오늘의 호흡은?',s:'마음의 속도를 재어 보세요',c:'p1',q:'요즘 내 마음 상태와 가장 가까운 것은?',opts:['바쁘게 몰아치는 중','잔잔하지만 답답함','설레는 일이 기다림','쉬고 싶은 마음뿐']},
+{t:'연애 조언편',s:'지금 내 연애의 온도는?',c:'p2',q:'좋아하는 사람 앞에서 나는?',opts:['먼저 다가가는 편','신호를 기다리는 편','티 안 나게 챙기는 편','혼자가 편한 편']},
+{t:'오늘 찾아올 반전은?',s:'예상 밖의 한 장면',c:'p3',q:'오늘 가장 끌리는 색은?',opts:['빨강','파랑','노랑','초록']},
+{t:'나는 어떤 캐릭터?',s:'내 안의 주인공 찾기',c:'p4',q:'친구들이 말하는 나는?',opts:['분위기 메이커','믿음직한 해결사','조용한 관찰자','자유로운 영혼']},
+{t:'오늘의 운동 조언',s:'몸이 보내는 신호',c:'p5',q:'지금 몸 상태는?',opts:['에너지가 넘침','어깨가 무거움','잠이 부족함','가볍게 걷고 싶음']}];
+var pending=null, profile=null;
+function $(id){return document.getElementById(id)}
+function toast(m){var t=$('toast');t.textContent=m;t.className='toast show';setTimeout(function(){t.className='toast'},2600)}
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return Math.abs(h)}
+function pick(arr,seed){return arr[hash(seed)%arr.length]}
+function score(seed,lo,hi){return lo+hash(seed)%(hi-lo+1)}
+function fmtDate(d){var w=['일','월','화','수','목','금','토'][d.getDay()];return d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+w+'요일'}
+function ganjiOf(d){var base=new Date(2000,0,1);var diff=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-base)/86400000);var idx=((54+diff)%60+60)%60;return STEMS[idx%10]+BRANCHES[idx%12]+'일'}
+function show(id){
+  var vs=document.querySelectorAll('.view');for(var i=0;i<vs.length;i++)vs[i].className='view';
+  $('v-'+id).className='view on';window.scrollTo(0,0);
+  var tabs=['home','sinnyeon','tarot','consult','shop'];
+  for(var j=0;j<tabs.length;j++){var el=$('tab-'+tabs[j]);if(el)el.className=(tabs[j]===id?'on':'')}
+  if(id==='my')renderMy();
+}
+function loadProfile(){try{profile=JSON.parse(localStorage.getItem('sinjeom')||'null')}catch(e){profile=null}return profile}
+function needProfile(id){return ['saju','sinnyeon','tojeong','today','tomorrow','pickday','couple','love','consult'].indexOf(id)>=0}
+function openMenu(id){
+  if(id==='all'){show('all');return}
+  if(needProfile(id)&&!loadProfile()){pending=id;show('input');nextStep(1);toast('사주정보를 먼저 넣어 주세요');return}
+  if(id==='couple'){show('couple');return}
+  if(id==='tarot'){show('tarot');tarotReset();return}
+  if(id==='dream'){show('dream');return}
+  if(id==='face'){show('face');return}
+  if(id==='name'){show('name');if(profile)$('nameIn').value=profile.name||'';return}
+  if(id==='zodiac'){show('zodiac');if(profile)selectZodiac(yearBranch(profile.y,profile.m,profile.d));return}
+  if(id==='psych'){show('psych');renderPsychList();return}
+  if(id==='pickday'){show('pickday');return}
+  if(id==='consult'){show('consult');return}
+  showResult(id);
+}
+function segPick(btn){var p=btn.parentNode;for(var i=0;i<p.children.length;i++)p.children[i].className='';btn.className='on'}
+function segVal(id){var el=$(id).querySelector('.on');return el?el.getAttribute('data-v'):''}
+function nextStep(n){
+  for(var i=1;i<=4;i++)$('is'+i).style.display=(i===n?'block':'none');
+  $('stepN').textContent='STEP '+n+' / 4';
+  var bars=$('stepBar').children;for(var j=0;j<4;j++)bars[j].className=(j<n?'on':'');
+  window.scrollTo(0,0);
+}
+function fillSelects(){
+  var now=new Date().getFullYear(),y,m,d,h,i,o;
+  var ys='';for(y=now;y>=1930;y--)ys+='<option value="'+y+'">'+y+'년</option>';
+  var ms='';for(m=1;m<=12;m++)ms+='<option value="'+m+'">'+m+'월</option>';
+  var ds='';for(d=1;d<=31;d++)ds+='<option value="'+d+'">'+d+'일</option>';
+  ['inY','cpY'].forEach(function(id){$(id).innerHTML=ys});
+  ['inM','cpM'].forEach(function(id){$(id).innerHTML=ms});
+  ['inD','cpD'].forEach(function(id){$(id).innerHTML=ds});
+  var hs='<option value="-1">시간 모름</option>';
+  var hn=['자시 23~01시','축시 01~03시','인시 03~05시','묘시 05~07시','진시 07~09시','사시 09~11시','오시 11~13시','미시 13~15시','신시 15~17시','유시 17~19시','술시 19~21시','해시 21~23시'];
+  for(h=0;h<12;h++)hs+='<option value="'+h+'">'+hn[h]+'</option>';
+  $('inH').innerHTML=hs;
+  $('inY').value=1990;$('cpY').value=1992;
+  var pd=$('pickDate');if(pd){var t=new Date();pd.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')}
+}
+function saveProfile(){
+  var name=$('inName').value.trim();
+  if(!name){toast('이름을 넣어 주세요');nextStep(1);return}
+  profile={name:name,y:+$('inY').value,m:+$('inM').value,d:+$('inD').value,h:+$('inH').value,gender:segVal('genSeg'),cal:segVal('calSeg')};
+  try{localStorage.setItem('sinjeom',JSON.stringify(profile))}catch(e){}
+  toast('사주정보가 저장됐어요');
+  var go=pending||'saju';pending=null;openMenu(go);
+}
+function editProfile(){
+  if(loadProfile()){$('inName').value=profile.name||'';$('inY').value=profile.y;$('inM').value=profile.m;$('inD').value=profile.d;$('inH').value=profile.h}
+  pending='saju';show('input');nextStep(1);
+}
+function yearBranch(y,m,d){var yy=(m<2||(m===2&&d<4))?y-1:y;return ((yy-4)%12+12)%12}
 function pillars(p){
- let y=p.y; if(p.m<2||(p.m===2&&p.d<4))y--;
- const yStem=((y-4)%10+10)%10,yBr=((y-4)%12+12)%12;
- const mBr=(p.m+1)%12,mStem=((yStem%5)*2+2+(p.m-1))%10;
- const dIdx=Math.floor(Date.UTC(p.y,p.m-1,p.d)/86400000),dStem=((dIdx+54)%10+10)%10,dBr=((dIdx+54)%12+12)%12;
- let list=[['년주',yStem,yBr],['월주',mStem,mBr],['일주',dStem,dBr]];
- if(p.h>=0)list.push(['시주',(dStem%5)*2+p.h>9?((dStem%5)*2+p.h)%10:(dStem%5)*2+p.h,p.h]);
- return list;
+  var yy=(p.m<2||(p.m===2&&p.d<4))?p.y-1:p.y;
+  var yStem=((yy-4)%10+10)%10, yBr=((yy-4)%12+12)%12;
+  var cut=[6,4,6,5,6,6,7,8,8,8,7,7];
+  var mBr=(p.m+1)%12; if(p.d<cut[p.m-1])mBr=(mBr+11)%12;
+  var mStem=((yStem%5)*2+2+((mBr-2+12)%12))%10;
+  var base=new Date(2000,0,1),dt=new Date(p.y,p.m-1,p.d);
+  var diff=Math.round((dt-base)/86400000);
+  var dIdx=((54+diff)%60+60)%60, dStem=dIdx%10, dBr=dIdx%12;
+  var out=[{lab:'년주',s:yStem,b:yBr},{lab:'월주',s:mStem,b:mBr},{lab:'일주',s:dStem,b:dBr}];
+  if(p.h>=0){var hStem=((dStem%5)*2+p.h)%10;out.push({lab:'시주',s:hStem,b:p.h})}
+  return out;
 }
-function ohCounts(p){const c=[0,0,0,0,0];pillars(p).forEach(x=>{c[ohOfStem[x[1]]]++;c[ohOfBranch[x[2]]]++});return c}
-const stemText=['큰 나무처럼 곧고 추진력이 강해, 목표를 정하면 끝까지 밀고 가는 기운입니다.','풀과 꽃처럼 유연하고 섬세해, 사람 마음을 읽고 부드럽게 설득하는 힘이 있습니다.','태양처럼 밝고 표현력이 좋아, 사람들 앞에 설 때 기운이 살아납니다.','촛불처럼 따뜻하고 집중력이 깊어, 한 가지에 몰두하면 큰 성과를 냅니다.','큰 산처럼 든든하고 믿음직해, 주변 사람이 기대는 중심이 됩니다.','논밭처럼 포용력이 넓어, 사람을 키우고 살림을 불리는 재주가 있습니다.','쇠처럼 단단하고 결단력이 있어, 옳다고 믿으면 흔들리지 않습니다.','보석처럼 예리하고 감각이 좋아, 완성도를 높이는 눈이 뛰어납니다.','큰 물처럼 지혜롭고 흐름을 읽어, 변화 속에서도 길을 찾습니다.','빗물처럼 조용히 스며들어, 섬세한 배려로 사람을 움직입니다.'];
-const ohText={목:'새로운 시작과 성장',화:'표현과 열정',토:'안정과 신뢰',금:'결단과 정리',수:'지혜와 유연함'};
-
-function sajuHTML(p,detail){
- const pil=pillars(p),c=ohCounts(p),total=c.reduce((a,b)=>a+b,0);
- const strong=ohNames[c.indexOf(Math.max(...c))],weak=ohNames[c.indexOf(Math.min(...c))];
- const dayStem=pil[2][1],r=rnd(baseSeed('saju'));
- let h='<h3>'+(p.n||'손')+'님의 사주</h3><div class="pillars">'+pil.map(x=>'<div>'+x[0]+'<b>'+stems[x[1]]+branches[x[2]]+'</b></div>').join('')+(pil.length<4?'<div>시주<b>모름</b></div>':'')+'</div>';
- h+='<p><b>타고난 기운.</b> 일간이 '+stems[dayStem]+'인 분은 '+stemText[dayStem]+'</p>';
- h+='<p><b>오행의 균형.</b> '+strong+' 기운이 가장 강해 '+ohText[strong]+' 쪽으로 힘이 실리고, '+weak+' 기운이 약해 '+ohText[weak]+'을(를) 의식해 채우면 운이 고르게 열립니다.</p>';
- h+=c.map((v,i)=>'<div class="oh"><span>'+ohNames[i]+'</span><div class="bar"><i style="width:'+Math.round(v/total*100)+'%"></i></div><span>'+Math.round(v/total*100)+'%</span></div>').join('');
- const topics=[['재물운','돈이 들어오는 길보다 새는 길을 막는 해입니다. 큰 지출은 날짜를 정해 미루고, 작은 저축을 꾸준히 이어 가면 연말에 눈에 보이는 목돈이 됩니다.'],['연애·결혼운','마음을 숨기기보다 솔직하게 표현할 때 인연이 가까워집니다. 이미 곁에 있는 사람과는 사소한 약속을 지키는 일이 신뢰를 크게 키웁니다.'],['직업운','혼자 밀어붙이기보다 사람과 나누어 맡을 때 성과가 커집니다. 배운 것을 기록으로 남기면 다음 기회가 그 기록을 보고 찾아옵니다.'],['건강운','잠과 식사 시간을 일정하게 지키는 것이 가장 큰 개운법입니다. 무리한 날 다음에는 반드시 쉬는 날을 붙여 두세요.']];
- topics.forEach(t=>{h+='<p><span class="score">'+t[0]+' '+score(t[0],68,96)+'점</span></p><p>'+t[1]+'</p>'});
- h+='<button class="btn dark" onclick="detailHTML()">상세 풀이 열기</button><div id="detailOut"></div>';
- return h;
+function elCount(p){
+  var c=[0,0,0,0,0],ps=pillars(p);
+  ps.forEach(function(x){c[STEM_EL[x.s]]++;c[BR_EL[x.b]]++});
+  return c;
 }
-function detailHTML(){
- const p=profile();if(!p){showPanel('상세 풀이','<p>먼저 사주정보를 저장해 주세요.</p>');return}
- const c=ohCounts(p),strong=ohNames[c.indexOf(Math.max(...c))],weak=ohNames[c.indexOf(Math.min(...c))];
- const parts=[['타고난 기운과 음양의 조화','강한 '+strong+' 기운은 삶의 중심축이고, 약한 '+weak+' 기운은 평생 채워 가는 숙제입니다. 음과 양은 한쪽으로 치우칠 때 탈이 나고, 서로 번갈아 설 때 운이 돕습니다. 바쁜 시기 뒤에는 의식적으로 고요한 시간을 두는 것이 이 사주의 가장 큰 개운법입니다.'],
- ['재물의 흐름','돈은 한 번에 크게 들어오기보다, 사람을 통해 길이 열리는 구조입니다. 신용을 지키고 약속 날짜를 어기지 않으면 소개와 재의뢰가 이어집니다. 보증과 동업은 문서로 남길 때만 하세요.'],
- ['연애와 결혼','마음이 깊어지는 속도가 느린 대신 한번 정하면 오래 갑니다. 상대의 말을 끝까지 듣는 습관이 갈등을 절반으로 줄입니다. 기념일보다 평범한 날의 다정함이 이 인연을 지킵니다.'],
- ['직업과 명예','전문성을 쌓을수록 운이 붙는 사주입니다. 자격, 기록, 작품처럼 남는 것을 만들면 나이가 들수록 가치가 오릅니다. 윗사람과의 마찰은 정면충돌보다 때를 기다리는 쪽이 이깁니다.'],
- ['건강','약한 '+weak+' 기운과 연결된 부위를 살피세요. 규칙적인 수면, 따뜻한 음식, 걷기 운동이 약보다 먼저입니다. 몸의 신호를 미루지 않는 것이 올해의 건강운을 지킵니다.'],
- ['대운과 올해','올해는 준비한 일이 모습을 드러내기 시작하는 해입니다. 상반기에 씨를 뿌리고 하반기에 거두는 흐름이니, 조급함만 버리면 됩니다. 큰 결정은 생일이 지난 뒤가 좋습니다.'],
- ['개운법','부족한 '+weak+' 기운을 생활에서 채우세요. 색과 방향, 음식과 습관을 조금씩 바꾸는 것만으로도 마음의 흐름이 달라집니다. 아침 햇빛을 보고 하루 계획을 한 줄로 적는 습관을 권합니다.']];
- $('detailOut').innerHTML=parts.map(x=>'<h3>'+x[0]+'</h3><p>'+x[1]+'</p>').join('');
+function seedOf(extra){return (profile?profile.name+profile.y+'-'+profile.m+'-'+profile.d+'-'+profile.h+profile.gender:'guest')+'|'+extra}
+function sec(t,body){return '<div class="sec"><h3>'+t+'</h3>'+body+'</div>'}
+function para(t){return '<p>'+t+'</p>'}
+function scoreBox(n,title,desc){return '<div class="score"><div><div class="num">'+n+'</div><small>점</small></div><div><b>'+title+'</b><p>'+desc+'</p></div></div>'}
+function resultCard(title,sub,inner){return '<div class="card"><h2>'+title+'</h2><p class="sub">'+sub+'</p>'+inner+'</div>'}
+var TOPIC={
+ money:['돈이 모이는 길이 하나로 좁혀지는 시기예요. 벌이는 늘 수 있지만 새는 곳도 함께 보이니, 고정 지출 하나만 줄여도 통장 잔고의 흐름이 달라져요. 큰 투자보다 내 손에 익은 일에서 나오는 수입이 단단합니다.',
+ '재물운은 꾸준함 쪽에 붙어 있어요. 한 방을 노리기보다 매달 들어오는 구조를 만들면, 하반기로 갈수록 여유가 눈에 보이게 쌓여요. 빌려주는 돈은 문서로 남기는 것이 좋아요.',
+ '쓰는 재미와 모으는 재미가 함께 오는 해예요. 다만 기분으로 지르는 소비가 반복되면 운이 흩어지니, 큰 지출은 하루만 미뤄 결정하세요. 그 하루가 돈을 지켜 줍니다.',
+ '숨은 수입원이 모습을 드러낼 수 있어요. 부업이나 재능으로 버는 돈, 오래 묵힌 물건 정리 같은 작은 흐름이 모여 목돈의 씨앗이 됩니다.'],
+ love:['연애운은 천천히 데워지는 쪽이에요. 처음부터 뜨겁기보다 대화가 쌓이며 마음이 열리는 인연이 오래갑니다. 이미 곁에 있는 사람이라면 작은 표현 하나가 관계를 크게 바꿔요.',
+ '사람을 끌어당기는 기운이 강해져요. 모임이나 일터에서 스치는 인연이 뜻밖의 설렘으로 이어질 수 있으니, 새로운 자리에 나가는 것을 미루지 마세요.',
+ '마음의 문이 열리기까지 시간이 필요한 시기예요. 서두르면 어긋나고, 여유를 두면 상대가 먼저 다가옵니다. 지난 인연을 정리하는 마음가짐이 새 인연의 자리를 만들어요.',
+ '따뜻함이 매력이 되는 때예요. 챙겨 주는 한마디, 기억해 주는 작은 취향이 상대 마음을 움직입니다. 결혼을 생각 중이라면 집안 이야기가 오가기 좋은 흐름이에요.'],
+ work:['일운은 실력으로 승부하는 흐름이에요. 맡은 일을 끝까지 마무리하는 모습이 윗사람 눈에 들어, 자리나 역할이 한 단계 올라갈 수 있어요. 이직을 생각한다면 준비를 마친 뒤 움직이는 것이 유리합니다.',
+ '새로운 판이 열리는 시기예요. 해 보지 않은 분야나 도구에서 기회가 오니, 배우는 데 쓰는 시간과 돈을 아까워하지 마세요. 그 투자가 내년 수입으로 돌아옵니다.',
+ '혼자보다 함께할 때 성과가 커져요. 동료나 동업자와 역할을 나누면 막혔던 일이 풀리고, 소개로 들어오는 일감이 늘어납니다. 다만 돈 계산은 처음부터 분명히 하세요.',
+ '이름을 알리는 운이 들어와 있어요. 결과물을 밖으로 보여 주고 기록으로 남기면, 생각지 못한 곳에서 제안이 들어옵니다. 겸손하되 숨지는 마세요.'],
+ health:['건강은 리듬이 핵심이에요. 잠자는 시간만 일정하게 지켜도 몸의 회복력이 달라져요. 목과 어깨, 소화 쪽이 약해지기 쉬우니 따뜻한 음식과 가벼운 걷기를 생활에 붙여 보세요.',
+ '에너지가 넘치는 만큼 과로가 되기 쉬워요. 쉬는 날을 미리 달력에 적어 두는 것이 보약입니다. 눈과 허리를 자주 풀어 주세요.',
+ '몸이 보내는 작은 신호를 놓치지 마세요. 검진을 미루고 있었다면 올해 안에 챙기는 것이 운을 지키는 길이에요. 규칙적인 식사가 기운을 안정시켜 줍니다.',
+ '마음의 피로가 몸으로 내려오기 쉬운 시기예요. 혼자만의 조용한 시간, 물 가까이 걷는 산책이 회복에 큰 도움이 됩니다.']};
+function topicSecs(seed,heads){
+  var keys=['money','love','work','health'],icons=['💰 재물운','💘 연애·결혼운','💼 직업운','🌿 건강운'],out='';
+  for(var i=0;i<4;i++)out+=sec(icons[i],para(pick(TOPIC[keys[i]],seed+keys[i])));
+  return out;
 }
-function saveSaju(){
- const p={n:$('fName').value.trim(),y:+$('fYear').value,m:+$('fMonth').value,d:+$('fDay').value,h:+$('fHour').value,cal:$('fCal').value,sex:$('fSex').value};
- localStorage.setItem('sinjeom',JSON.stringify(p));
- $('sajuOut').innerHTML=sajuHTML(p);go('inputCard');
+function sajuHTML(deep){
+  var p=profile,ps=pillars(p),c=elCount(p),total=ps.length*2;
+  var dayStem=ps[2].s,info=STEM_INFO[dayStem];
+  var maxI=0,minI=0;for(var i=1;i<5;i++){if(c[i]>c[maxI])maxI=i;if(c[i]<c[minI])minI=i}
+  var seed=seedOf('saju');
+  var ph='<div class="pillars">'+ps.map(function(x){return '<div class="pillar"><small>'+x.lab+'</small><b>'+STEMS[x.s]+BRANCHES[x.b]+'</b><span>'+ELS[STEM_EL[x.s]]+'·'+ELS[BR_EL[x.b]]+'</span></div>'}).join('')+(ps.length<4?'<div class="pillar" style="opacity:.45"><small>시주</small><b>?</b><span>시간 모름</span></div>':'')+'</div>';
+  var bars=c.map(function(v,i){var pc=Math.round(v/total*100);return '<div class="bar"><div class="lab"><span>'+ELS[i]+'</span><span>'+pc+'%</span></div><div class="track"><div class="fill" style="width:'+pc+'%;background:'+EL_COLOR[ELS[i]]+'"></div></div></div>'}).join('');
+  var sc=score(seed,78,96);
+  var inner=scoreBox(sc,'총운 '+STEMS[dayStem]+' 일간 · '+info.t,esc(p.name)+'님의 타고난 기운을 읽었어요. 강한 기운은 '+ELS[maxI]+', 채우면 좋은 기운은 '+ELS[minI]+'이에요.')
+    +ph+sec('타고난 기운',para(info.d)+para(EL_STRONG[ELS[maxI]]))
+    +sec('음양오행의 균형',bars+para(EL_WEAK[ELS[minI]]))
+    +topicSecs(seed)
+    +sec('올해의 조언',para(pick(['올해는 벌이는 해보다 다지는 해로 삼으면 내년이 크게 열려요. 한 가지 목표를 정해 끝까지 밀어붙이는 힘이 운을 부릅니다.','올해는 사람이 곧 기회의 문이에요. 오래 연락 못 한 사람에게 먼저 안부를 건네 보세요. 그 한 통이 일과 돈의 흐름을 바꿀 수 있어요.','올해는 이동과 변화에 운이 실려 있어요. 자리나 환경을 바꾸는 결정이 있다면 미루지 않는 편이 좋아요. 다만 계약서는 두 번 읽으세요.','올해는 내 실력을 밖으로 보여 주는 해예요. 자격이나 결과물, 기록을 남기면 내년 수입의 크기가 달라집니다.'],seed+'advice')));
+  if(deep){
+    inner+=sec('상세 풀이 · 대운의 흐름',para('대운은 십 년 단위로 바뀌는 큰 물결이에요. '+esc(p.name)+'님은 '+(p.gender==='여자'?'부드럽게 스며드는 흐름 속에서':'곧게 나아가는 흐름 속에서')+' 중년으로 갈수록 재물과 자리가 함께 안정되는 구조예요. 젊은 시절의 시행착오는 헛된 것이 아니라, 나중에 크게 쓰일 밑천이 됩니다. 특히 '+ELS[maxI]+'의 기운이 강해지는 시기에는 벌이는 힘이 커지고, '+ELS[minI]+'의 기운을 채우는 시기에는 마음이 편안해지며 인복이 늘어납니다.'))
+    +sec('상세 풀이 · 개운법',para('부족한 '+ELS[minI]+'의 기운을 채우는 것이 개운의 핵심이에요. '+EL_WEAK[ELS[minI]]+' 또 강한 '+ELS[maxI]+'의 기운은 나누어 쓸 때 빛이 나니, 후배나 가까운 사람을 챙기는 일이 곧 내 운을 키우는 일이 됩니다. 아침 햇빛을 쬐고, 지갑과 책상을 정리하는 작은 습관이 기운의 흐름을 맑게 해 줘요.'))
+    +sec('상세 풀이 · 인연과 귀인',para(pick(['귀인은 멀리 있지 않아요. 일터에서 묵묵히 지켜봐 주는 선배, 혹은 오래된 친구의 한마디가 결정적인 순간에 방향을 잡아 줍니다.','귀인은 새로운 자리에서 만나는 사람이에요. 처음 보는 모임에 나가는 것을 두려워하지 않으면, 일과 인연이 함께 열립니다.','귀인은 가족과 가까운 사람 쪽에 있어요. 집안의 어른이나 배우자의 조언을 가볍게 넘기지 마세요.'],seed+'gui')));
+  }else{
+    inner+='<button class="btn gold" onclick="showResult(\'sajuDeep\')">상세 풀이 열기</button>';
+  }
+  return resultCard('☯️ 정통사주','태어난 날의 기운으로 읽는 타고난 운명이에요.',inner);
 }
-
-/* 공통 풀이 문장 */
-function dailyHTML(label,extra){
- const r=rnd(baseSeed(extra));
- const opens=['오늘은 막혔던 일이 풀리는 실마리가 보이는 날입니다.','사람을 통해 좋은 소식이 들어오는 흐름입니다.','조급함을 내려놓으면 오히려 일이 빨리 풀립니다.','작은 결정 하나가 큰 흐름을 바꾸는 날입니다.','기운이 고르게 차 있어 무리만 하지 않으면 좋은 날입니다.'];
- const money=['돈은 들어오는 쪽보다 지키는 쪽에서 운이 열립니다. 예정에 없던 지출은 하루 미뤄 보세요.','작은 수입이 이어지는 흐름입니다. 받은 돈을 바로 쓰지 말고 일부를 떼어 두세요.','가격을 비교하고 사는 것만으로 재물운이 살아납니다.'];
- const love=['가까운 사람에게 먼저 안부를 건네면 마음이 풀립니다.','솔직한 한마디가 오해를 녹입니다.','새 인연보다 곁에 있는 사람의 소중함이 보이는 날입니다.'];
- const work=['오전에 중요한 일을 먼저 끝내면 오후가 가벼워집니다.','혼자 안고 있던 일을 나누면 속도가 붙습니다.','기록을 남기는 일이 다음 기회를 만듭니다.'];
- return '<p><span class="score">총운 '+score(extra,65,97)+'점</span></p><p><b>'+label+'.</b> '+pick(r,opens)+'</p><p><b>돈·일.</b> '+pick(r,money)+' '+pick(r,work)+'</p><p><b>연애·사람.</b> '+pick(r,love)+'</p><p><b>행운.</b> 행운의 색은 '+pick(r,['짙은 파랑','황금색','초록','흰색','자주색'])+'이고, 행운의 숫자는 '+(1+Math.floor(r()*45))+'입니다. ' +pick(r,['오후 세 시 전후의 연락을 놓치지 마세요.','따뜻한 차 한 잔이 기운을 고르게 합니다.','걷는 길에 떠오른 생각을 메모해 두세요.'])+'</p>';
+var DAY_LINES={
+ total:['오늘은 막혔던 일이 술술 풀리는 날이에요. 미뤄 둔 연락이나 결정을 오늘 처리하면 생각보다 가볍게 끝납니다.','오늘은 속도를 줄일수록 운이 붙는 날이에요. 서두른 결정은 한 번만 더 살펴보세요.','오늘은 사람이 운을 가져오는 날이에요. 먼저 인사하고 먼저 웃으면 좋은 소식이 따라옵니다.','오늘은 정리하는 날이에요. 책상과 마음속 묵은 것을 치우면 새 기회가 들어올 자리가 생깁니다.','오늘은 도전에 운이 실린 날이에요. 해 볼까 망설였던 일을 작게라도 시작해 보세요.'],
+ money:['돈운은 지출 관리에 달렸어요. 충동구매만 피하면 저녁에 통장이 웃습니다.','작은 수입이나 할인, 뜻밖의 혜택이 생길 수 있어요. 영수증과 쿠폰을 챙겨 보세요.','빌리거나 빌려주는 돈은 오늘 피하는 것이 좋아요. 내 돈은 내 손에 두세요.','투자 이야기는 오늘 결정하지 마세요. 하루 묵히면 보이는 것이 달라집니다.'],
+ love:['연애운은 따뜻한 말 한마디에 달렸어요. 고맙다는 표현이 상대 마음을 녹입니다.','설레는 신호가 올 수 있는 날이에요. 답장을 너무 늦추지 마세요.','혼자만의 시간이 필요한 날이에요. 억지로 맞추기보다 솔직한 편이 관계에 좋아요.','옛 인연이 떠오를 수 있어요. 연락하기 전에 마음부터 정리해 보세요.'],
+ work:['일운은 집중력이 빛나는 날이에요. 가장 어려운 일을 오전에 끝내 보세요.','동료의 도움이 큰 힘이 돼요. 혼자 끙끙대지 말고 먼저 물어보세요.','실수가 생기기 쉬운 날이니 보내기 전에 한 번 더 확인하세요.','새 아이디어가 떠오르는 날이에요. 메모해 두면 돈이 되는 씨앗이 됩니다.'],
+ luck:['행운의 색은 보라, 행운의 방향은 동쪽이에요.','행운의 색은 노랑, 가까운 곳에서 좋은 일이 생겨요.','행운의 색은 파랑, 물 한 잔이 기운을 바꿔 줘요.','행운의 색은 초록, 식물 가까이에서 마음이 풀려요.','행운의 색은 빨강, 자신감 있게 말하면 통하는 날이에요.']};
+function dayHTML(offset,title,icon,dateObj){
+  var d=dateObj||new Date();if(!dateObj)d.setDate(d.getDate()+offset);
+  var seed=seedOf('day'+d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate());
+  var sc=score(seed,62,98);
+  var inner=scoreBox(sc,fmtDate(d),ganjiOf(d)+'의 기운과 '+esc(profile.name)+'님의 사주가 만나는 날이에요.')
+   +sec('총운',para(pick(DAY_LINES.total,seed+'t')))
+   +sec('💰 재물운',para(pick(DAY_LINES.money,seed+'m')))
+   +sec('💘 연애운',para(pick(DAY_LINES.love,seed+'l')))
+   +sec('💼 일·학업운',para(pick(DAY_LINES.work,seed+'w')))
+   +sec('🍀 행운 포인트',para(pick(DAY_LINES.luck,seed+'k')+' 행운의 숫자는 '+(hash(seed+'n')%45+1)+'이에요.'));
+  return resultCard(icon+' '+title,'날짜마다 달라지는 기운을 읽어 드려요.',inner);
 }
-
-function openMenu(key){
- const p=profile();
- if(key==='saju'){if(!p){go('inputCard');return}$('sajuOut').innerHTML=sajuHTML(p);go('inputCard');return}
- if(key==='today')return showPanel('오늘의 운세',dailyHTML('오늘의 운세','today'));
- if(key==='tomorrow')return showPanel('내일의 운세',dailyHTML('내일의 운세','tomorrow'));
- if(key==='love')return showPanel('연애운',dailyHTML('연애운','love'));
- if(key==='pickday')return showPanel('지정일 운세','<p>궁금한 날을 골라 주세요.</p><input type="date" id="pickDate"><button class="btn" onclick="pickDayGo()">그날 운세 보기</button><div id="pickOut"></div>');
- if(key==='newyear'){const r=rnd(baseSeed('newyear'));return showPanel((now.getFullYear()+1)+'년 신년운세','<p><span class="score">총운 '+score('newyear',70,97)+'점</span></p><p>새해는 '+pick(r,['준비해 온 일이 결실을 맺는 해','새로운 사람과 길이 열리는 해','기반을 단단히 다지는 해','도전한 만큼 얻는 해'])+'입니다. 상반기에는 배우고 준비하는 일에, 하반기에는 보여 주고 거두는 일에 힘을 쓰세요.</p><p><b>재물.</b> '+pick(r,['꾸준한 저축이 목돈이 됩니다.','소개를 통한 수입이 늘어납니다.','큰 지출은 봄을 넘겨 결정하세요.'])+'</p><p><b>연애·가정.</b> '+pick(r,['마음을 표현하는 만큼 가까워집니다.','집안의 작은 경사가 이어집니다.','오래된 오해가 풀리는 해입니다.'])+'</p><p><b>조심할 점.</b> '+pick(r,['보증과 동업은 문서 없이는 하지 마세요.','무리한 일정이 건강을 해칩니다.','말 한마디가 오해를 부르니 확인하고 말하세요.'])+'</p>')}
- if(key==='tojeong'){const y=p?p.y:1990;const lines=['새로운 시작에 좋은 달입니다.','돈의 흐름이 살아납니다.','사람을 조심하고 약속을 지키세요.','기다리던 소식이 옵니다.','건강을 챙기면 운이 열립니다.','이동과 변화에 좋은 달입니다.','귀인의 도움이 있습니다.','지출을 줄이고 저축하세요.','일이 풀리기 시작합니다.','인연이 가까워지는 달입니다.','마무리를 잘하면 결실이 큽니다.','한 해를 정리하고 새 계획을 세우세요.'];let h='<p>'+y+'년생 토정비결입니다. 태어난 해에 따라 달별 흐름이 달라집니다.</p>';for(let i=0;i<12;i++)h+='<p><b>'+(i+1)+'월.</b> '+lines[(i+y)%12]+'</p>';return showPanel('토정비결',h)}
- if(key==='compat')return showPanel('짝궁합','<p>두 사람의 태어난 해를 적어 주세요.</p><label>내 태어난 해</label><input id="cMe" type="number" value="'+(p?p.y:'')+'" placeholder="예: 1990"><label>상대 태어난 해</label><input id="cYou" type="number" placeholder="예: 1993"><button class="btn" onclick="compatGo()">궁합 보기</button><div id="compatOut"></div>');
- if(key==='tarot')return tarotStart();
- if(key==='dream')return showPanel('꿈해몽','<p>꿈에 나온 것을 적어 주세요. 예: 뱀, 돈, 물, 이빨, 돼지, 용, 불</p><input id="dreamIn" placeholder="꿈 내용을 적어 주세요"><button class="btn" onclick="dreamGo()">해몽 보기</button><div id="dreamOut"></div>');
- if(key==='face')return faceStart();
- if(key==='name')return showPanel('이름풀이','<label>이름</label><input id="nameIn" value="'+(p?p.n:'')+'" placeholder="이름을 적어 주세요"><button class="btn" onclick="nameGo()">이름풀이 보기</button><div id="nameOut"></div>');
- if(key==='tti'){const sel=p?(((p.y-4)%12)+12)%12:0;return showPanel('띠운세','<label>띠를 골라 주세요</label><select id="ttiSel">'+animals.map((a,i)=>'<option value="'+i+'"'+(i===sel?' selected':'')+'>'+a+'띠</option>').join('')+'</select><button class="btn" onclick="ttiGo()">띠운세 보기</button><div id="ttiOut"></div>')}
- if(key==='psy'){const r=rnd(Date.now()%100000);const qs=['오늘의 호흡은?','오늘 찾아올 뜻밖의 일은?','오늘의 운동 조언','손쉽게 행운을 얻는 방법','지금 내 마음이 원하는 것은?'];const q=pick(r,qs);return showPanel('심리풀이','<h3>'+q+'</h3><p>'+pick(r,['마음이 먼저 움직이는 날입니다. 떠오른 생각을 적어 두면 답이 보입니다.','쉬어 가는 용기가 필요한 때입니다. 짧은 산책이 생각을 정리해 줍니다.','가까운 사람에게 고맙다는 말을 건네 보세요. 마음이 가벼워집니다.','완벽하려 애쓰기보다 하나만 끝내는 하루로 만들어 보세요.'])+'</p><button class="btn dark" onclick="openMenu(\'psy\')">다른 심리풀이</button>')}
+function sinnyeonHTML(){
+  var y=new Date().getFullYear()+1,seed=seedOf('sinnyeon'+y),sc=score(seed,74,97);
+  var qs=['1분기 · 씨앗을 뿌리는 때','2분기 · 싹이 트는 때','3분기 · 열매를 거두는 때','4분기 · 곳간을 채우는 때'];
+  var qtext=['새해 초에는 방향을 정하는 일이 가장 중요해요. 목표를 하나로 좁히고, 오래된 빚이나 묵은 약속을 정리하면 한 해의 흐름이 가벼워집니다. 사람 만나는 자리가 늘어나니 인연을 소홀히 하지 마세요.',
+  '봄에서 초여름으로 넘어가며 일이 속도를 내요. 준비해 온 것이 눈에 보이는 성과로 바뀌기 시작하고, 돈의 흐름도 함께 움직입니다. 건강 리듬만 무너지지 않게 지키세요.',
+  '한 해 중 가장 바쁘고 성과가 큰 시기예요. 큰 결정과 계약, 이동이 이 시기에 몰릴 수 있어요. 바쁜 만큼 가족과 가까운 사람을 챙기는 마음이 운을 지켜 줍니다.',
+  '거둔 것을 정리하고 내년을 준비하는 시기예요. 무리한 확장보다 내실을 다지면 새해 운이 더 크게 열립니다. 한 해 동안 고마웠던 사람에게 인사하는 것이 마지막 개운법이에요.'];
+  var inner=scoreBox(sc,y+'년 총운',esc(profile.name)+'님의 새해 기운을 미리 읽었어요.')
+   +qs.map(function(q,i){return sec(q,para(qtext[i]))}).join('')
+   +topicSecs(seed+'y')
+   +sec('새해 개운법',para(pick(['새해 첫 달에 지갑을 새것으로 바꾸거나 정리하면 재물운이 맑아져요.','새해에는 아침 시간을 내 것으로 만드는 것이 운을 여는 열쇠예요.','새해에는 오래 미룬 배움을 시작하세요. 그 공부가 돈으로 돌아옵니다.'],seed+'open')));
+  return resultCard('🎆 신년운세',y+'년 한 해의 흐름을 분기별로 풀어 드려요.',inner);
 }
-function pickDayGo(){const v=$('pickDate').value;if(!v){$('pickOut').innerHTML='<p>날짜를 골라 주세요.</p>';return}$('pickOut').innerHTML=dailyHTML(v+' 운세','pick'+v)}
-
-/* 궁합 */
-function compatGo(){
- const a=+$('cMe').value,b=+$('cYou').value;
- if(!a||!b){$('compatOut').innerHTML='<p>두 분의 태어난 해를 모두 적어 주세요.</p>';return}
- const aa=animals[(((a-4)%12)+12)%12],bb=animals[(((b-4)%12)+12)%12];
- const diff=Math.abs(a-b)%12,table=[88,76,92,71,85,79,68,90,74,87,72,94],sc=table[diff];
- const r=rnd(seedOf(a+'-'+b));
- $('compatOut').innerHTML='<p><span class="score">궁합 '+sc+'점</span></p><p><b>'+aa+'띠와 '+bb+'띠.</b> '+pick(r,['서로 부족한 기운을 채워 주는 인연입니다.','닮은 듯 달라서 함께 있을 때 균형이 잡힙니다.','한쪽이 이끌고 한쪽이 받쳐 주는 구조라 오래 갑니다.','처음보다 시간이 지날수록 깊어지는 인연입니다.'])+'</p><p><b>연애.</b> '+pick(r,['표현을 아끼지 않을 때 마음이 가까워집니다.','작은 약속을 지키는 일이 신뢰를 키웁니다.','함께 웃는 시간이 이 인연의 힘입니다.'])+'</p><p><b>결혼·생활.</b> 돈 쓰는 방식만 미리 맞추면 큰 다툼 없이 삽니다. 집안일은 나누어 맡고, 피곤한 날에는 말을 줄이는 약속을 해 두세요.</p><p><b>조심할 점.</b> '+pick(r,['자존심 싸움이 길어지면 마음이 멀어집니다.','가족 이야기는 두 사람이 먼저 맞추고 전하세요.','바쁠수록 안부를 묻는 습관이 필요합니다.'])+'</p><p><b>좋은 시기.</b> '+(now.getMonth()+1)+'월과 '+(((now.getMonth()+4)%12)+1)+'월에 함께 계획하는 일이 잘 풀립니다.</p>';
+var MONTH_LINES=['새로운 시작에 운이 붙어요. 망설이던 일을 시작하기 좋은 달입니다.','사람 인연이 넓어지는 달이에요. 소개와 모임에서 기회가 옵니다.','돈의 흐름이 활발해져요. 들어오는 만큼 나가는 것도 보이니 관리가 필요해요.','몸과 마음을 쉬게 해야 하는 달이에요. 무리하면 탈이 나니 속도를 줄이세요.','실력이 인정받는 달이에요. 맡은 일을 끝까지 밀어붙이면 보상이 따라옵니다.','이동과 변화의 기운이 강해요. 자리나 환경의 변화가 좋은 쪽으로 작용합니다.','연애와 가정운이 따뜻해지는 달이에요. 가까운 사람에게 표현을 아끼지 마세요.','경쟁이 치열해지는 달이에요. 남과 비교하기보다 내 속도를 지키는 것이 이기는 길입니다.','숨은 기회가 모습을 드러내요. 오래 준비한 일이 빛을 보기 시작합니다.','지출이 늘기 쉬운 달이에요. 큰 계약은 한 번 더 살펴보고 결정하세요.','귀인의 도움이 닿는 달이에요. 어려운 일은 혼자 안고 있지 말고 손을 내미세요.','한 해를 마무리하며 곳간이 차는 달이에요. 정리와 감사가 내년 운을 불러옵니다.'];
+function tojeongHTML(){
+  var y=new Date().getFullYear(),seed=seedOf('tojeong'+y),sc=score(seed,70,96);
+  var start=hash(seed)%12,months='';
+  for(var i=0;i<12;i++){var ms=score(seed+'m'+i,58,98);
+    months+='<div class="month"><b>'+(i+1)+'월</b><span class="ms">'+ms+'점</span><p>'+MONTH_LINES[(start+i)%12]+'</p></div>'}
+  var inner=scoreBox(sc,y+'년 토정비결 총운',esc(profile.name)+'님의 한 해 열두 달 흐름이에요.')
+   +'<div class="months">'+months+'</div>'
+   +sec('올해의 조언',para(pick(TOPIC.money,seed+'adv')+' '+pick(DAY_LINES.luck,seed+'lk')));
+  return resultCard('📜 토정비결','열두 달의 기운을 달마다 풀어 드려요.',inner);
 }
-
-/* 타로 */
-const TAROT=[['🌟','별','희망과 회복의 카드입니다. 어두운 시기를 지나 빛이 보이기 시작합니다.'],['☀️','태양','기쁨과 성공의 카드입니다. 숨기지 말고 드러낼수록 운이 커집니다.'],['🌙','달','불안과 직감의 카드입니다. 확인되지 않은 말에 흔들리지 마세요.'],['👑','황제','책임과 질서의 카드입니다. 규칙을 세우면 일이 안정됩니다.'],['👸','여황제','풍요와 돌봄의 카드입니다. 사람을 챙기는 일이 복으로 돌아옵니다.'],['🧙','마법사','재능과 시작의 카드입니다. 가진 도구로 지금 시작할 때입니다.'],['💞','연인','선택과 인연의 카드입니다. 마음이 가는 쪽이 답입니다.'],['🏇','전차','추진력의 카드입니다. 방향만 정하면 빠르게 나아갑니다.'],['🦁','힘','부드러운 강함의 카드입니다. 눌러 이기기보다 다스려 이깁니다.'],['🏮','은둔자','성찰의 카드입니다. 혼자만의 시간이 답을 줍니다.'],['🎡','운명의 수레바퀴','전환점의 카드입니다. 흐름이 바뀌니 기회를 놓치지 마세요.'],['⚖️','정의','균형과 계약의 카드입니다. 문서와 약속을 분명히 하세요.'],['🌍','세계','완성의 카드입니다. 마무리한 일이 다음 문을 엽니다.'],['🗼','탑','갑작스러운 변화의 카드입니다. 무너진 자리에서 새것이 섭니다.'],['😈','악마','집착의 카드입니다. 끊어야 할 습관을 돌아보세요.'],['👼','절제','조화의 카드입니다. 서두르지 않는 것이 가장 빠른 길입니다.'],['🃏','광대','새 출발의 카드입니다. 가볍게 시작하면 길이 열립니다.'],['📿','교황','조언과 배움의 카드입니다. 어른의 말을 새겨들으세요.'],['🔮','여사제','직감의 카드입니다. 조용한 마음이 진실을 봅니다.'],['💀','죽음','끝과 새 시작의 카드입니다. 놓아야 새것이 들어옵니다.'],['🎺','심판','소식과 부활의 카드입니다. 기다리던 연락이 옵니다.'],['🙃','매달린 사람','기다림의 카드입니다. 보는 각도를 바꾸면 답이 보입니다.']];
-let tarotPicked=[],tarotDeck=[];
-function tarotStart(){tarotPicked=[];tarotDeck=[...TAROT].sort(()=>Math.random()-.5);
- showPanel('타로','<p>마음속 질문을 떠올리고, 카드 세 장을 골라 주세요. 과거·현재·미래 순서로 열립니다.</p><div class="deck" id="deck">'+Array.from({length:18},(_,i)=>'<button onclick="tarotPick(this,'+i+')">✦</button>').join('')+'</div><div id="tarotOut" style="margin-top:16px"></div>')}
-function tarotPick(btn,i){if(tarotPicked.length>=3)return;btn.disabled=true;tarotPicked.push(tarotDeck[i]);
- const labels=['과거','현재','미래'];
- let h='<div class="tarot">'+tarotPicked.map((c,j)=>'<div><div class="big">'+c[0]+'</div><b>'+labels[j]+' · '+c[1]+'</b></div>').join('')+'</div>';
- h+=tarotPicked.map((c,j)=>'<p><b>'+labels[j]+'의 '+c[1]+'.</b> '+c[2]+'</p>').join('');
- if(tarotPicked.length===3){const r=rnd(Date.now()%99999);h+='<h3>종합 풀이</h3><p>'+pick(r,['지금의 선택이 앞으로의 흐름을 바꿉니다. 미뤄 둔 결정을 이번 주 안에 내리세요.','사람과의 인연이 답을 가져옵니다. 먼저 연락하는 쪽이 운을 잡습니다.','돈보다 마음의 안정이 먼저입니다. 마음이 고르면 돈의 길도 열립니다.'])+'</p><button class="btn dark" onclick="tarotStart()">카드 다시 섞기</button>'}
- $('tarotOut').innerHTML=h;
+function loveHTML(){
+  var seed=seedOf('love'+new Date().getFullYear()),sc=score(seed,68,97);
+  var inner=scoreBox(sc,'연애운',esc(profile.name)+'님의 마음의 온도를 읽었어요.')
+   +sec('지금의 연애운',para(pick(TOPIC.love,seed+'a')))
+   +sec('인연이 오는 자리',para(pick(['인연은 일과 가까운 자리에서 와요. 업무로 스치는 사람, 거래처나 모임에서 자주 마주치는 얼굴을 눈여겨보세요.','인연은 취미와 배움의 자리에서 와요. 좋아하는 것을 하러 나가는 발걸음이 곧 운의 발걸음입니다.','인연은 소개로 닿아요. 가까운 사람에게 솔직히 말해 두면 생각지 못한 연결이 생깁니다.','인연은 이동 중에 와요. 여행이나 출장, 새로운 동네에서 마음이 움직이는 만남이 기다립니다.'],seed+'place')))
+   +sec('상대에게 통하는 매력',para(pick(['차분히 들어 주는 태도가 가장 큰 매력이에요. 말을 아끼고 눈을 맞추는 순간 상대 마음이 열립니다.','밝은 에너지와 웃음이 매력이에요. 함께 있으면 가벼워지는 사람이라는 인상이 오래 남아요.','꼼꼼히 챙기는 세심함이 매력이에요. 작은 약속을 지키는 모습이 신뢰로 쌓입니다.'],seed+'charm')))
+   +sec('조심할 점',para('마음이 급해지면 상대 속도를 앞질러 가기 쉬워요. 확인받고 싶은 마음이 커질 때일수록 한 박자 쉬어 가세요. 그 여유가 오히려 상대를 끌어당깁니다.'));
+  return resultCard('💘 연애운','올해 마음의 흐름과 인연의 자리를 풀어 드려요.',inner);
 }
-
-/* 꿈해몽 */
-const DREAMS={'뱀':'재물과 귀인의 상징입니다. 큰 뱀일수록 들어올 복이 큽니다.','돈':'돈을 줍는 꿈은 실제 수입보다 기회의 소식에 가깝습니다.','물':'맑은 물은 마음과 재물이 함께 맑아진다는 뜻입니다.','이빨':'가족과 건강을 살피라는 신호입니다. 가까운 사람의 안부를 물어보세요.','돼지':'복과 재물이 굴러 들어오는 길몽입니다.','용':'큰 성취와 명예의 상징입니다. 준비한 일을 드러낼 때입니다.','불':'열정과 번창의 상징입니다. 다만 말다툼은 조심하세요.','똥':'재물운이 강하게 들어오는 꿈으로 풀이합니다.','바다':'넓은 기회와 이동의 운이 열립니다.','강아지':'충실한 인연과 반가운 소식이 옵니다.'};
-function dreamGo(){const v=$('dreamIn').value.trim();let body='그 꿈은 마음속 변화가 시작됐다는 신호입니다. 꿈에서 느낀 감정이 길흉을 가릅니다. 기뻤다면 좋은 소식, 불안했다면 준비하라는 뜻으로 보세요.';
- for(const k in DREAMS)if(v.includes(k))body=DREAMS[k];
- $('dreamOut').innerHTML='<p><b>'+(v||'꿈')+' 해몽.</b> '+body+'</p><p><b>재물.</b> 가까운 시일 안에 작은 수입이나 절약의 기회가 생깁니다.</p><p><b>사람.</b> 오래 연락 없던 사람에게서 소식이 올 수 있습니다.</p><p><b>오늘 조언.</b> 꿈 이야기를 너무 무겁게 안지 말고, 좋은 기운만 챙겨 하루를 시작하세요.</p>'}
-
-/* 관상 */
-const FACES=[['긴 얼굴','말상','얼굴이 길고 이마가 넓은 형','','생각이 깊고 계획성이 뛰어납니다. 말년에 운이 모이는 형으로, 전문 분야에서 이름을 얻습니다. 재물은 천천히 쌓이고, 인연은 늦게 깊어집니다.'],
-['이마 좁고 턱 넓은 얼굴','실속형','이마가 좁고 턱이 넓은 형','⏢','생활력이 강하고 실속을 챙기는 형입니다. 손재주가 좋고 끈기가 있어 자수성가하는 분이 많습니다. 고집만 조금 누그러뜨리면 인복이 커집니다.'],
-['이마 넓고 턱 좁은 얼굴','두뇌형','이마가 넓고 턱이 좁은 형','▽','머리가 빠르고 감각이 예민한 형입니다. 기획과 창작에서 빛나며, 초년 운이 강합니다. 체력을 챙기면 운이 오래 이어집니다.'],
-['둥글 가름한 얼굴','인복형','둥글고 가름한 형','○','인상이 부드럽고 사람을 끌어당기는 형입니다. 인복으로 일이 풀리며, 서비스와 상담 분야에서 강합니다. 거절하는 연습이 재물을 지킵니다.'],
-['마름모 얼굴','개성형','광대가 도드라진 마름모 형','◇','개성이 강하고 추진력이 있는 형입니다. 남이 못 보는 기회를 먼저 잡습니다. 말의 속도를 줄이면 리더로 인정받습니다.']];
-function faceStart(){showPanel('관상','<p>내 얼굴형과 가장 가까운 것을 골라 주세요.</p><div class="face">'+FACES.map((f,i)=>'<button onclick="faceGo('+i+')">'+f[0]+'<br><span class="feat">'+f[2]+'</span>'+(f[3]?'<span class="shape">'+f[3]+'</span>':'')+'</button>').join('')+'</div><div id="faceOut"></div>')}
-function faceGo(i){const f=FACES[i];$('faceOut').innerHTML='<h3>'+f[0]+' ('+f[1]+')</h3><p>'+f[4]+'</p><p><b>재물.</b> 자기 분야를 깊이 파면 돈이 따라옵니다.</p><p><b>연애·결혼.</b> 솔직한 표현이 인연을 오래 가게 합니다.</p><p><b>직업.</b> 사람과 부딪히는 자리에서 강점이 드러납니다.</p><p><b>건강·조언.</b> 잠을 규칙적으로 자는 것이 얼굴빛과 운을 함께 살립니다.</p>'}
-
-/* 이름풀이 */
-function nameGo(){const v=$('nameIn').value.trim();if(!v){$('nameOut').innerHTML='<p>이름을 적어 주세요.</p>';return}
- const r=rnd(seedOf(v));const sc=68+Math.floor(r()*30);
- $('nameOut').innerHTML='<p><span class="score">'+v+' 이름운 '+sc+'점</span></p><p>'+pick(r,['부드럽게 불리는 이름이라 인복이 따릅니다.','힘 있게 울리는 이름이라 추진력이 강합니다.','맑은 울림의 이름이라 신뢰를 얻기 쉽습니다.'])+' 첫 글자는 시작의 기운, 가운데 글자는 사람과의 인연, 마지막 글자는 마무리의 복을 뜻합니다.</p><p><b>재물.</b> 이름을 걸고 하는 일에서 신용이 돈이 됩니다.</p><p><b>인연.</b> 이름을 자주 불러 주는 사람 곁에서 운이 열립니다.</p><p><b>조언.</b> 서명과 도장을 정성껏 쓰는 습관이 이름운을 살립니다.</p>'}
-
-/* 띠운세 */
-function ttiGo(){const i=+$('ttiSel').value;const r=rnd(baseSeed('tti'+i));
- $('ttiOut').innerHTML='<p><span class="score">'+animals[i]+'띠 총운 '+(65+Math.floor(r()*33))+'점</span></p><p>'+pick(r,['움직일수록 운이 열리는 해입니다.','기다림 끝에 소식이 오는 흐름입니다.','사람을 통해 길이 열리는 시기입니다.'])+'</p><p><b>돈.</b> '+pick(r,['작은 저축이 목돈이 됩니다.','소개로 수입이 늘어납니다.','큰 지출은 날짜를 정해 미루세요.'])+'</p><p><b>일.</b> 맡은 일을 끝까지 마무리하면 인정받습니다.</p><p><b>연애.</b> 먼저 안부를 건네는 쪽이 마음을 얻습니다.</p><p><b>건강.</b> 잠과 식사를 규칙적으로 지키세요.</p><p><b>행운.</b> 행운의 색은 '+pick(r,['황금색','짙은 파랑','초록','흰색'])+'입니다.</p>'}
-
-/* 상담·마이·설정·알림 */
-function openPanel(kind){
- if(kind==='consult')return showPanel('상담','<p>궁금한 주제를 골라 주세요. 저장한 사주정보를 바탕으로 자세히 풀어 드립니다.</p>'+['올해 운세','돈 문제','연애·결혼','직업·사업','건강','조심할 점'].map(q=>'<span class="tag" onclick="consultGo(\''+q+'\')">'+q+'</span>').join('')+'<div id="consultOut"></div>');
- if(kind==='my'){const p=profile();return showPanel('마이',(p?'<p><b>저장된 사주정보</b><br>'+p.n+' · '+p.y+'.'+p.m+'.'+p.d+' · '+p.cal+' · '+p.sex+'</p>':'<p>아직 저장된 사주정보가 없어요. 먼저 사주정보를 입력해 주세요.</p>')+'<button class="btn naver" onclick="loginNote(\'네이버\')">네이버로 로그인</button><button class="btn kakao" onclick="loginNote(\'카카오톡\')">카카오톡으로 로그인</button><button class="btn light" onclick="loginNote(\'구글\')">구글로 로그인</button><div id="loginOut"></div><button class="btn dark" onclick="openPanel(\'setting\')">설정 열기</button>')}
- if(kind==='setting'){const on=localStorage.getItem('sinjeomAlarm')==='1';return showPanel('설정','<p><b>매일 운세 알림</b></p><button class="btn '+(on?'dark':'')+'" onclick="toggleAlarm()">'+(on?'알림 끄기':'알림 켜기')+'</button><p class="note">알림을 켜면 이 기기에 설정이 저장됩니다.</p><button class="btn light" onclick="go(\'inputCard\')">내 사주정보 고치기</button>')}
- if(kind==='notice')return showPanel('알림','<p>오늘의 운세가 새로 열렸어요.</p><button class="btn" onclick="openMenu(\'today\')">오늘의 운세 보기</button>');
+function showResult(id){
+  var html='';
+  if(id==='saju')html=sajuHTML(false);
+  else if(id==='sajuDeep')html=sajuHTML(true);
+  else if(id==='today')html=dayHTML(0,'오늘의 운세','☀️');
+  else if(id==='tomorrow')html=dayHTML(1,'내일의 운세','🌅');
+  else if(id==='sinnyeon')html=sinnyeonHTML();
+  else if(id==='tojeong')html=tojeongHTML();
+  else if(id==='love')html=loveHTML();
+  $('resultBox').innerHTML=html;show('result');
 }
-function loginNote(name){$('loginOut').innerHTML='<p class="note">'+name+' 로그인은 연결 준비 중입니다. 지금은 사주정보를 이 기기에 저장해 그대로 이어서 볼 수 있어요.</p>'}
-function toggleAlarm(){const on=localStorage.getItem('sinjeomAlarm')==='1';localStorage.setItem('sinjeomAlarm',on?'0':'1');openPanel('setting')}
-function consultGo(q){const r=rnd(baseSeed('consult'+q));
- const body={'올해 운세':'올해는 준비한 일이 모습을 드러내는 해입니다. 상반기에 뿌리고 하반기에 거두는 흐름이니 조급함을 버리세요.','돈 문제':'돈은 새는 길을 막는 것이 먼저입니다. 고정 지출을 적어 보고, 남는 돈의 일부를 먼저 떼어 저축하세요.','연애·결혼':'마음을 숨기기보다 표현할 때 인연이 가까워집니다. 상대의 말을 끝까지 듣는 습관이 갈등을 줄입니다.','직업·사업':'전문성을 쌓을수록 운이 붙습니다. 기록과 자격처럼 남는 것을 만드세요.','건강':'잠과 식사 시간을 일정하게 지키는 것이 가장 큰 개운법입니다.','조심할 점':'보증과 동업은 문서 없이는 하지 마세요. 말 한마디가 오해를 부르니 확인하고 말하세요.'}[q];
- $('consultOut').innerHTML='<h3>'+q+'</h3><p>'+body+'</p><p>'+pick(r,['가까운 달에 좋은 소식이 있습니다.','사람을 통해 길이 열립니다.','미뤄 둔 일을 시작하면 흐름이 바뀝니다.'])+' 궁금한 점을 더 적어 주시면 이어서 풀어 드릴게요.</p><textarea id="consultQ" placeholder="궁금한 점을 적어 주세요"></textarea><button class="btn" onclick="consultMore()">이어서 상담하기</button><div id="consultMoreOut"></div>'}
-function consultMore(){const v=$('consultQ').value.trim();const r=rnd(seedOf(v+baseSeed('more')));$('consultMoreOut').innerHTML='<p>'+pick(r,['그 일은 서두르기보다 때를 고르는 것이 중요합니다.','마음이 가는 쪽으로 한 걸음만 먼저 움직여 보세요.','가까운 사람의 조언 속에 답이 있습니다.'])+' 지금 흐름에서는 작은 실행이 큰 변화를 만듭니다.</p>'}
-
-/* 행운 번호 */
-function drawNums(){const s=new Set();while(s.size<6)s.add(1+Math.floor(Math.random()*45));$('nums').textContent=[...s].sort((a,b)=>a-b).join(' · ')}
-drawNums();
+function pickDayResult(){
+  var v=$('pickDate').value;if(!v){toast('날짜를 골라 주세요');return}
+  var parts=v.split('-'),d=new Date(+parts[0],+parts[1]-1,+parts[2]);
+  $('pickBox').innerHTML=dayHTML(0,'지정일 운세','📅',d);
+  $('pickBox').scrollIntoView({behavior:'smooth'});
+}
+function coupleResult(){
+  var name=$('cpName').value.trim()||'상대방';
+  var py=+$('cpY').value,pm=+$('cpM').value,pd=+$('cpD').value;
+  var myBr=yearBranch(profile.y,profile.m,profile.d),pBr=yearBranch(py,pm,pd);
+  var diff=Math.abs(myBr-pBr)%12;if(diff>6)diff=12-diff;
+  var table=[92,74,86,70,95,72,64];
+  var sc=Math.min(98,table[diff]+hash(seedOf('cp'+py+pm+pd))%5);
+  var myEl=ELS[STEM_EL[pillars(profile)[2].s]];
+  var pEl=ELS[STEM_EL[pillars({y:py,m:pm,d:pd,h:-1})[2].s]];
+  var seed=seedOf('couple'+name+py+'-'+pm+'-'+pd);
+  var inner=scoreBox(sc,ANIMALS[myBr]+'띠 × '+ANIMALS[pBr]+'띠',esc(profile.name)+'님과 '+esc(name)+'님의 기운이 만나는 자리예요. 일간의 기운은 '+myEl+'과 '+pEl+'이에요.')
+   +sec('총평',para(pick(['두 사람은 서로 부족한 부분을 채워 주는 조합이에요. 한쪽이 앞서면 다른 쪽이 중심을 잡아 주어, 함께 있을 때 일이 더 잘 풀립니다. 오래 볼수록 정이 깊어지는 궁합이에요.',
+   '닮은 듯 다른 두 사람이에요. 취향은 통하는데 결정 방식이 달라 가끔 부딪히지만, 그 차이가 오히려 서로를 성장시켜 줍니다. 대화의 양이 궁합의 질을 정해요.',
+   '처음부터 편하게 느껴지는 인연이에요. 말이 잘 통하고 웃음 코드가 맞아 함께 있는 시간이 가볍습니다. 다만 편함에만 머물지 말고 함께 목표를 세우면 관계가 단단해져요.',
+   '끌림이 강한 만큼 감정의 파도도 있는 조합이에요. 좋을 때는 누구보다 뜨겁고, 서운할 때는 말이 날카로워질 수 있어요. 규칙 하나, 화난 날은 결정하지 않기를 정해 두세요.'],seed+'total')))
+   +sec('💘 연애',para(pick(TOPIC.love,seed+'love')))
+   +sec('🏠 결혼·함께 사는 삶',para(pick(['생활 리듬이 잘 맞는 편이라 함께 사는 삶에서 큰 마찰이 적어요. 돈 관리는 한 사람이 맡고 다른 사람이 확인하는 방식이 잘 맞습니다.',
+   '집안일과 돈 쓰는 방식에서 기준이 다를 수 있어요. 처음부터 역할을 나누고 공동 지출 규칙을 정하면 오래 편안한 가정이 됩니다.',
+   '서로의 가족을 챙기는 마음이 닮아 있어 집안 화목운이 좋아요. 명절이나 큰일 때 두 사람이 한 팀이 되는 모습이 복을 부릅니다.'],seed+'home')))
+   +sec('💰 돈 궁합',para(pick(['한쪽이 벌고 한쪽이 지키는 구조가 잘 맞아요. 공동 목표를 세우면 돈이 모이는 속도가 눈에 띄게 빨라집니다.',
+   '둘 다 쓰는 재미를 아는 타입이라, 저축을 자동이체로 먼저 빼 두는 장치가 필요해요. 그 장치만 있으면 재물운은 함께 커집니다.',
+   '돈 이야기가 솔직하게 오가는 조합이에요. 숨기는 것 없이 공유하면 큰돈이 들어오는 시기를 함께 잡을 수 있어요.'],seed+'money')))
+   +sec('⚠️ 조심할 점',para(pick(['서운함을 쌓아 두다 한 번에 터뜨리는 패턴을 조심하세요. 작을 때 말하는 것이 이 궁합의 개운법이에요.',
+   '각자의 친구와 혼자만의 시간을 존중해 주세요. 붙어 있는 시간이 길수록 오히려 멀어질 수 있는 조합이에요.',
+   '말투가 거칠어지는 순간을 조심하세요. 내용은 맞아도 말투 때문에 상처가 남는 궁합이라, 부드럽게 말하면 운이 붙습니다.'],seed+'warn')))
+   +sec('🍀 좋은 시기',para('두 사람 모두에게 좋은 시기는 '+(hash(seed+'when')%12+1)+'월 무렵이에요. 여행이나 큰 약속, 집안 이야기를 나누기 좋은 때이니 그 시기를 잘 써 보세요.'));
+  $('coupleBox').innerHTML=resultCard('💑 궁합','두 사람의 띠와 오행으로 읽은 궁합이에요.',inner);
+  $('coupleBox').scrollIntoView({behavior:'smooth'});
+}
+var TAROT=[
+['바보','🃏','#7c3aed','새로운 시작과 자유로운 발걸음'],['마법사','🪄','#db2777','능력과 실행력, 판을 만드는 힘'],
+['여사제','🌙','#334155','직감과 숨은 진실'],['여황제','👑','#059669','풍요와 돌봄, 결실'],
+['황제','🏛️','#b45309','질서와 책임, 단단한 기반'],['교황','🕊️','#6d28d9','조언과 전통, 믿음'],
+['연인','💞','#ec4899','선택과 끌림, 마음의 결합'],['전차','🏇','#2563eb','추진력과 승리, 방향 잡기'],
+['힘','🦁','#d97706','부드러운 용기와 인내'],['은둔자','🏮','#475569','성찰과 혼자만의 답'],
+['운명의 수레바퀴','🎡','#7c2d12','전환점과 흐름의 변화'],['정의','⚖️','#0f766e','균형과 공정한 결과'],
+['매달린 사람','🙃','#0369a1','멈춤 속의 깨달음'],['죽음','🦋','#1e293b','끝과 새 출발, 정리'],
+['절제','🏺','#0891b2','조화와 조절, 천천히 섞기'],['악마','🔥','#991b1b','집착과 유혹, 묶인 마음'],
+['탑','⚡','#7f1d1d','갑작스러운 변화와 깨달음'],['별','⭐','#1d4ed8','희망과 치유, 맑아지는 길'],
+['달','🌕','#4338ca','불안과 꿈, 보이지 않는 것'],['태양','☀️','#ea580c','성공과 기쁨, 드러나는 빛'],
+['심판','🎺','#a16207','결단과 부활, 부름에 답하기'],['세계','🌍','#15803d','완성과 성취, 한 바퀴의 끝']];
+var TAROT_LINES={
+ now:['지금 상황은 겉보다 속이 더 움직이고 있어요. 조급해하지 말고 흐름을 읽으면 답이 보입니다.','지금은 결정의 무게가 큰 시기예요. 마음이 끌리는 쪽에 이유가 있으니 직감을 가볍게 보지 마세요.','지금은 버티는 힘이 곧 실력이 되는 때예요. 조금만 더 가면 길이 열립니다.'],
+ money:['돈과 일에서는 서두른 계약을 조심하세요. 조건을 한 번 더 읽는 것이 이 카드의 조언이에요.','일에서는 인정받는 흐름이에요. 맡은 것을 끝까지 보여 주면 보상이 따라옵니다.','돈은 지키는 쪽이 유리해요. 큰 지출은 다음 달로 미루는 편이 좋습니다.'],
+ love:['사람 관계에서는 솔직한 한마디가 막힌 것을 풀어 줘요.','상대 마음은 생각보다 가까이 있어요. 먼저 다가가는 용기가 필요해요.','관계에서는 거리를 두는 시간이 오히려 마음을 확인시켜 줘요.'],
+ luck:['행운은 아침 시간에 있어요. 일찍 움직인 날 좋은 일이 생깁니다.','행운의 색은 보라예요. 작은 소품 하나로 기운을 바꿔 보세요.','행운은 물 가까이에 있어요. 산책하며 생각을 정리해 보세요.']};
+var tarotPicked=[],tarotDeck=[];
+function tarotReset(){
+  tarotPicked=[];
+  tarotDeck=TAROT.slice();
+  for(var i=tarotDeck.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=tarotDeck[i];tarotDeck[i]=tarotDeck[j];tarotDeck[j]=t}
+  $('tSlots').innerHTML='<div class="slot">과거</div><div class="slot">현재</div><div class="slot">미래</div>';
+  $('tarotBox').innerHTML='';
+  var html='';for(var k=0;k<12;k++)html+='<div class="tcard" onclick="tarotPick(this,'+k+')">✦</div>';
+  $('deck').innerHTML=html;
+}
+function tarotPick(el,idx){
+  if(tarotPicked.length>=3)return;
+  el.className='tcard picked';
+  tarotPicked.push(tarotDeck[idx]);
+  var labels=['과거','현재','미래'];
+  $('tSlots').innerHTML=tarotPicked.map(function(c,i){
+    return '<div class="rcard" style="background:linear-gradient(160deg,'+c[2]+',#17142b)"><small>'+labels[i]+'</small><div class="sym">'+c[1]+'</div><b>'+c[0]+'</b></div>';
+  }).join('')+labels.slice(tarotPicked.length).map(function(l){return '<div class="slot">'+l+'</div>'}).join('');
+  if(tarotPicked.length===3)tarotResult();
+}
+function tarotResult(){
+  var q=$('tq').value.trim();
+  var labels=['과거','현재','미래'],inner='';
+  if(q)inner+=sec('질문',para('“'+esc(q)+'”'));
+  tarotPicked.forEach(function(c,i){
+    var r=Math.random();
+    inner+=sec(labels[i]+' · '+c[0]+' '+c[1],para(c[3]+'의 카드가 나왔어요. '+TAROT_LINES.now[Math.floor(r*3)])
+      +para(TAROT_LINES.money[Math.floor(Math.random()*3)]+' '+TAROT_LINES.love[Math.floor(Math.random()*3)]));
+  });
+  inner+=sec('종합 풀이',para('세 장을 이어 보면, 과거의 '+tarotPicked[0][0]+'에서 현재의 '+tarotPicked[1][0]+'을 지나 미래의 '+tarotPicked[2][0]+'으로 흐르는 이야기예요. '
+    +pick(['흐름은 좋은 쪽으로 기울어 있어요. 지금의 선택을 믿고 한 걸음만 더 나아가 보세요.','서두르기보다 때를 기다리는 것이 유리한 흐름이에요. 준비를 마친 사람에게 기회가 옵니다.','변화를 피하지 않을 때 운이 열려요. 익숙한 것을 조금 내려놓으면 새 길이 보입니다.'],'tarot'+Math.random())
+    +' '+TAROT_LINES.luck[Math.floor(Math.random()*3)]));
+  inner+='<button class="btn gold" onclick="tarotReset();window.scrollTo(0,0)">다시 뽑기</button>';
+  $('tarotBox').innerHTML=resultCard('🃏 타로 풀이','고른 세 장의 카드를 이어서 읽어 드려요.',inner);
+  $('tarotBox').scrollIntoView({behavior:'smooth'});
+}
+var DREAMS={
+ '뱀':['재물과 인연의 상징이에요. 큰 뱀이었다면 큰돈이나 귀한 인연이 가까이 와 있다는 뜻으로 읽어요.','뱀 꿈은 돈과 사람, 두 가지 모두와 닿아 있어요. 무섭지 않았다면 좋은 소식의 전조로 보세요.'],
+ '돈':['돈을 줍거나 받는 꿈은 실제 수입보다 기회의 신호예요. 작은 제안이나 부업을 가볍게 보지 마세요.','돈 꿈은 욕심이 아니라 준비가 됐다는 마음의 표시예요. 들어오는 흐름을 잡을 그릇을 마련하세요.'],
+ '물':['맑은 물은 마음과 운이 맑아지는 신호예요. 탁한 물이었다면 묵은 걱정을 씻어 내는 과정으로 읽어요.','물이 넘치는 꿈은 감정과 재물이 함께 차오르는 뜻이에요. 흘러넘치기 전에 담을 곳을 정해 두세요.'],
+ '이빨':['이빨 꿈은 가까운 사람에 대한 걱정이나 말실수에 대한 경계예요. 오늘은 말을 아끼는 것이 개운법이에요.','이빨이 빠지는 꿈은 변화의 신호로도 읽어요. 오래된 것을 놓아야 새것이 들어옵니다.'],
+ '돼지':['돼지 꿈은 대표적인 재물 꿈이에요. 돼지가 크고 깨끗할수록 들어오는 복이 크다고 읽어요.','돼지를 안거나 받는 꿈은 뜻밖의 수입과 인연을 뜻해요. 오늘 복권을 사도 좋은 날이에요.'],
+ '용':['용 꿈은 큰 성공과 명예의 상징이에요. 승진이나 합격, 사업의 도약 같은 큰 변화가 가까이 있어요.','용이 하늘로 오르는 꿈은 막혔던 일이 크게 풀리는 신호예요. 자신감을 갖고 밀어붙이세요.'],
+ '똥':['똥 꿈은 재물 꿈으로 유명해요. 더럽게 느껴져도 돈이 들어오는 길몽으로 읽는 경우가 많아요.','똥을 밟거나 만지는 꿈은 뜻밖의 횡재를 뜻해요. 작은 기회도 놓치지 마세요.'],
+ '불':['불 꿈은 열정과 번창의 상징이에요. 집이나 일터에 불이 붙는 꿈은 사업이 일어나는 길몽으로 읽어요.','불을 끄는 꿈은 급한 일이 정리되는 신호예요. 마음의 열기도 함께 가라앉습니다.'],
+ '강아지':['강아지 꿈은 믿을 수 있는 사람과 따뜻한 인연을 뜻해요. 가까운 사람의 도움을 받아들이세요.','강아지가 따라오는 꿈은 충성스러운 조력자가 나타난다는 신호예요.'],
+ '바다':['바다 꿈은 마음의 크기와 미래의 넓이를 보여 줘요. 잔잔한 바다는 안정, 파도치는 바다는 변화의 전조예요.','바다를 건너는 꿈은 큰 목표를 향해 나아가는 중이라는 뜻이에요.'],
+ '해':['해가 뜨는 꿈은 새 출발과 성공의 상징이에요. 미뤄 둔 일을 시작하기 좋은 신호입니다.','해를 안는 꿈은 큰 복과 명예가 들어오는 길몽으로 읽어요.'],
+ '포도':['포도송이 꿈은 결실과 자손, 재물이 알알이 맺히는 뜻이에요. 준비한 일이 열매를 맺을 때가 가까워요.','포도를 먹는 꿈은 달콤한 성과와 인연을 뜻해요.'],
+ '하늘':['하늘을 나는 꿈은 자유와 도약의 상징이에요. 막힌 현실에서 벗어날 길이 열리고 있어요.','맑은 하늘 꿈은 마음이 개고 운이 트이는 신호예요.'],
+ '집':['집 꿈은 내 삶의 기반과 가족운을 보여 줘요. 새 집으로 이사하는 꿈은 운의 자리 이동을 뜻해요.','집이 넓어지는 꿈은 재물과 자리가 함께 커지는 길몽이에요.'],
+ '아기':['아기 꿈은 새 일의 탄생과 순수한 기회를 뜻해요. 작게 시작한 일이 크게 자랄 수 있어요.','아기를 안는 꿈은 책임과 함께 복이 들어오는 신호예요.'],
+ '죽음':['죽음 꿈은 끝이 아니라 새 출발의 상징으로 읽어요. 오래된 고민이 정리되고 새 흐름이 시작됩니다.','누군가 죽는 꿈은 그 사람과의 관계가 새로운 국면으로 넘어간다는 뜻일 수 있어요.']};
+function dreamResult(word){
+  var w=(word||$('dreamIn').value).trim();
+  if(!w){toast('꿈 내용을 넣어 주세요');return}
+  $('dreamIn').value=w;
+  var key=null;for(var k in DREAMS){if(w.indexOf(k)>=0){key=k;break}}
+  var seed='dream'+w+(profile?profile.y:'');
+  var body=key?pick(DREAMS[key],seed):pick(['이 꿈은 지금 마음이 가장 신경 쓰는 일을 비춰 주는 거울이에요. 꿈속 감정이 편안했다면 좋은 흐름, 불안했다면 정리할 일이 있다는 신호로 읽어요.',
+   '이 꿈은 가까운 시일 안에 작은 변화가 온다는 신호예요. 꿈에서 본 장면과 비슷한 상황이 현실에서 오면, 그때의 선택이 운을 정합니다.',
+   '이 꿈은 묵은 기운이 빠져나가고 새 기운이 들어오는 과정이에요. 오늘은 가볍게 정리하고 일찍 쉬는 것이 개운법이에요.'],seed);
+  var inner=sec('꿈의 뜻',para(body))
+   +sec('💰 재물·사람',para(pick(['돈의 흐름은 작은 곳에서 시작돼요. 오늘 들어오는 제안이나 연락을 가볍게 넘기지 마세요.','사람 인연이 움직이는 시기예요. 오래된 지인에게서 뜻밖의 도움이 올 수 있어요.','재물보다 사람이 먼저인 꿈이에요. 가까운 사람과의 약속을 지키면 돈도 따라옵니다.'],seed+'m')))
+   +sec('🍀 오늘의 조언',para(pick(DAY_LINES.luck,seed+'k')+' 꿈은 신호일 뿐, 운을 만드는 것은 오늘의 선택이에요.'));
+  $('dreamBox').innerHTML=resultCard('🌙 꿈해몽 · '+esc(w),'꿈속 상징을 풀어 드려요.',inner);
+  $('dreamBox').scrollIntoView({behavior:'smooth'});
+}
+var FACES=[
+{n:'긴 얼굴',feat:'이마·코·턱이 길고 갸름해요',shape:'',
+ d:'긴 얼굴은 생각의 깊이가 남다른 상이에요. 한 가지에 몰입하면 끝을 보는 집중력이 강하고, 전문 분야에서 이름을 남기기 좋은 얼굴입니다. 말보다 글로 표현할 때 힘이 실리고, 나이가 들수록 품격이 더해지는 상이에요.',
+ money:'전문 지식과 자격으로 버는 돈이 단단해요. 한 분야를 오래 파면 몸값이 오르는 구조입니다.',
+ love:'천천히 마음을 여는 편이라, 오래 지켜봐 주는 사람과 인연이 깊어져요. 결혼 후에는 가정을 묵묵히 지키는 힘이 강합니다.',
+ work:'연구, 기획, 기술처럼 깊이가 필요한 일에서 빛나요. 조직보다 자기 이름으로 일할 때 운이 커집니다.',
+ health:'목과 어깨, 소화 쪽을 챙기세요. 생각이 많을 때 몸이 먼저 지치는 타입이에요.'},
+{n:'이마 좁고 턱 넓은 얼굴',feat:'턱과 볼에 힘이 있어요',shape:'⏢',
+ d:'이마가 좁고 턱이 넓은 얼굴은 실행력과 끈기의 상이에요. 말보다 행동이 먼저고, 한번 잡은 일은 놓지 않아 결국 해내는 사람입니다. 현장에서 강하고, 위기 때 중심을 잡는 힘이 있어 주변에서 의지하는 얼굴이에요.',
+ money:'몸으로 벌고 쌓는 재물운이 강해요. 부동산이나 실물 자산과 인연이 깊습니다.',
+ love:'표현은 투박해도 마음은 한결같아요. 한번 정한 사람에게 끝까지 가는 의리가 매력이에요.',
+ work:'현장, 영업, 사업처럼 부딪히며 만드는 일에서 강해요. 사장 체질인 경우가 많습니다.',
+ health:'턱과 치아, 혈압을 챙기세요. 화를 참으면 몸으로 쌓이는 타입이에요.'},
+{n:'이마 넓고 턱 좁은 얼굴',feat:'이마가 훤하고 턱이 갸름해요',shape:'▽',
+ d:'이마가 넓고 턱이 좁은 얼굴은 머리와 감각의 상이에요. 아이디어가 많고 눈치가 빨라, 새로운 것을 먼저 알아채는 힘이 있어요. 초년에 운이 빨리 열리는 편이라 젊은 시절의 선택이 인생을 크게 좌우합니다.',
+ money:'아이디어와 정보로 버는 돈에 강해요. 다만 들어온 돈을 지키는 장치가 필요합니다.',
+ love:'설렘을 좋아하고 표현이 밝아요. 마음이 식는 것도 빠를 수 있으니, 깊이를 더하는 노력이 인연을 오래 가게 해요.',
+ work:'기획, 마케팅, 창작처럼 머리를 쓰는 일에서 빛나요. 변화가 빠른 환경이 잘 맞습니다.',
+ health:'눈과 신경 쪽 피로를 조심하세요. 잠을 줄이면 운도 함께 줄어드는 타입이에요.'},
+{n:'둥글 가름한 얼굴',feat:'볼이 둥글고 부드러워요',shape:'○',
+ d:'둥글고 가름한 얼굴은 복과 인연의 상이에요. 사람을 편하게 하는 부드러움이 있어 어디서든 환영받고, 먹을 복과 인복이 함께 따라옵니다. 겉은 온화하지만 속은 야무져서, 실속을 챙기는 감각도 뛰어난 얼굴이에요.',
+ money:'사람을 통해 돈이 들어오는 구조예요. 소개와 단골이 재물의 문이 됩니다.',
+ love:'따뜻함이 가장 큰 매력이에요. 함께 있으면 편안한 사람이라 결혼운이 좋은 상입니다.',
+ work:'서비스, 상담, 교육처럼 사람을 상대하는 일에서 강해요. 조직 안에서 분위기를 살리는 역할이 잘 맞습니다.',
+ health:'체중과 당 관리에 신경 쓰세요. 먹는 즐거움이 큰 만큼 규칙이 필요해요.'},
+{n:'마름모 얼굴',feat:'광대가 도드라지고 턱이 뾰족해요',shape:'◇',
+ d:'마름모 얼굴은 개성과 승부욕의 상이에요. 자기 색이 분명해서 남과 똑같이 사는 법이 없고, 한번 꽂히면 누구보다 빠르게 치고 나갑니다. 예술과 기술, 승부가 있는 분야에서 두각을 나타내는 얼굴이에요.',
+ money:'한 번에 크게 버는 흐름이 있어요. 다만 기복도 함께 오니, 벌었을 때 나누어 담아 두는 습관이 필요해요.',
+ love:'끌림이 강하고 표현이 솔직해요. 자존심 싸움만 피하면 뜨겁고 오래가는 인연이 됩니다.',
+ work:'디자인, 기술, 전문직처럼 자기 이름이 걸리는 일에서 강해요. 남 밑보다 독립이 잘 맞습니다.',
+ health:'신경성 소화 장애와 두통을 조심하세요. 쉬는 법을 배우는 것이 개운법이에요.'}];
+function facePick(i){
+  var btns=$('faceGrid').children;for(var j=0;j<btns.length;j++)btns[j].className='facebtn'+(j===i?' on':'');
+  var f=FACES[i];
+  var inner=sec('총평',para(f.d))+sec('💰 재물운',para(f.money))+sec('💘 연애·결혼운',para(f.love))
+   +sec('💼 직업운',para(f.work))+sec('🌿 건강운',para(f.health))
+   +sec('🍀 관상 조언',para('얼굴형은 타고난 그릇이고, 표정은 매일 만드는 운이에요. 자주 웃고 눈을 맞추는 습관이 어떤 얼굴형에도 복을 더해 줍니다.'));
+  $('faceBox').innerHTML=resultCard('🪞 관상 · '+f.n,f.feat,inner);
+  $('faceBox').scrollIntoView({behavior:'smooth'});
+}
+var CHO_EL={'ㄱ':'목','ㅋ':'목','ㄴ':'화','ㄷ':'화','ㄹ':'화','ㅌ':'화','ㅁ':'토','ㅂ':'토','ㅍ':'토','ㅅ':'금','ㅈ':'금','ㅊ':'금','ㅇ':'수','ㅎ':'수'};
+var CHO_LIST=['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
+function nameResult(){
+  var name=$('nameIn').value.trim();
+  if(!name){toast('이름을 넣어 주세요');return}
+  var total=0,rows='',els={};
+  for(var i=0;i<name.length;i++){
+    var code=name.charCodeAt(i)-0xAC00;
+    if(code<0||code>11171){continue}
+    var cho=CHO_LIST[Math.floor(code/588)],jung=Math.floor((code%588)/28),jong=code%28;
+    var strokes=3+((code*7)%9)+(jong?2:0);
+    total+=strokes;var el=CHO_EL[cho]||'토';els[el]=(els[el]||0)+1;
+    rows+='<div class="month"><b>'+name[i]+'</b><span class="ms">'+strokes+'획 · '+el+'</span><p>'+el+'의 기운을 품은 글자예요. '+
+      pick(['부드럽게 사람을 끌어당기는 힘이 있어요.','곧고 분명한 인상을 주는 글자예요.','따뜻함과 포용력이 느껴지는 글자예요.','총명함과 재치가 묻어나는 글자예요.'],'nm'+name+i)+'</p></div>';
+  }
+  if(!total){toast('한글 이름을 넣어 주세요');return}
+  var good=[3,5,6,8,11,13,15,16,18,21,23,24,25,29,31,32,33,35,37,39,41,45,47,48,52,57,61,63,65,67,68,81];
+  var isGood=good.indexOf(total%81||81)>=0;
+  var sc=score('name'+name,72,97)+(isGood?3:0);if(sc>99)sc=99;
+  var elKeys=Object.keys(els).join('·');
+  var inner=scoreBox(sc,'총 '+total+'획 · '+(isGood?'길한 수리':'다듬어 가는 수리'),esc(name)+' 이름에 담긴 기운은 '+elKeys+'이에요.')
+   +'<div class="months">'+rows+'</div>'
+   +sec('이름 총평',para(pick(['이름의 울림이 부드러워 사람이 편하게 다가오는 이름이에요. 부를수록 인연이 붙는 이름이라, 자기소개를 자주 할수록 운이 열립니다.',
+   '이름에 힘이 실려 있어 첫인상이 분명한 이름이에요. 책임 있는 자리에서 이름값이 빛나는 구조입니다.',
+   '이름의 흐름이 맑아 재능을 펼치기 좋은 이름이에요. 한 가지 분야를 오래 파면 이름이 곧 브랜드가 됩니다.'],'name'+name)))
+   +sec('💰 재물·직업',para(pick(TOPIC.money,'nameM'+name)))
+   +sec('💘 인연',para(pick(TOPIC.love,'nameL'+name)))
+   +sec('🍀 조언',para('이름은 매일 불리는 주문과 같아요. 또렷하게 소개하고, 서명과 명함에 정성을 들이면 이름의 기운이 더 크게 작동합니다.'));
+  $('nameBox').innerHTML=resultCard('✍️ 이름풀이 · '+esc(name),'한 자 한 자의 획수와 오행을 읽었어요.',inner);
+  $('nameBox').scrollIntoView({behavior:'smooth'});
+}
+var ZODIAC_TXT=['새로운 문이 열리는 해예요. 작게 시작한 일이 크게 자랄 수 있으니 씨앗을 아끼지 마세요.','인연이 넓어지는 해예요. 소개와 모임에서 일과 사람이 함께 옵니다.','돈의 흐름이 활발해져요. 벌이는 만큼 관리가 중요해지는 시기입니다.','쉬어 가는 지혜가 필요한 해예요. 몸을 돌보면 운도 함께 회복됩니다.','실력이 인정받는 해예요. 맡은 일의 마무리가 보상으로 돌아옵니다.','변화와 이동에 운이 실려요. 자리 이동이 좋은 쪽으로 작용합니다.','가정과 연애운이 따뜻해져요. 가까운 사람에게 표현을 아끼지 마세요.','경쟁 속에서도 내 속도를 지키면 이기는 해예요. 비교는 금물입니다.','숨은 기회가 드러나는 해예요. 오래 준비한 일이 빛을 봅니다.','지출 관리가 운을 지키는 해예요. 큰 계약은 두 번 살펴보세요.','귀인의 도움이 닿는 해예요. 혼자 안고 있지 말고 손을 내미세요.','곳간이 차는 해예요. 정리와 감사가 내년 운을 불러옵니다.'];
+function selectZodiac(i){
+  var btns=$('zGrid').children;for(var j=0;j<btns.length;j++)btns[j].className=(j===i?'on':'');
+  var y=new Date().getFullYear(),seed='zodiac'+i+y+(profile?profile.m+''+profile.d:'');
+  var sc=score(seed,66,97),m=new Date().getMonth();
+  var inner=scoreBox(sc,ANIMALS[i]+'띠 '+y+'년 총운',ZODIAC_TXT[(i+y)%12])
+   +sec('💰 돈운',para(pick(TOPIC.money,seed+'m')))
+   +sec('💼 일운',para(pick(TOPIC.work,seed+'w')))
+   +sec('💘 연애운',para(pick(TOPIC.love,seed+'l')))
+   +sec('🌿 건강운',para(pick(TOPIC.health,seed+'h')))
+   +sec('📅 이번 달',para((m+1)+'월은 '+pick(['움직일수록 운이 붙는 달이에요. 약속을 미루지 마세요.','정리하고 비우는 달이에요. 비운 자리에 새 복이 들어옵니다.','사람 만나는 일이 돈으로 이어지는 달이에요.','무리하지 않는 것이 이기는 달이에요. 쉬는 것도 전략입니다.'],seed+'mon')+' 행운의 숫자는 '+(hash(seed+'n')%45+1)+'이에요.'));
+  $('zBox').innerHTML=resultCard(ANIMAL_EM[i]+' '+ANIMALS[i]+'띠 운세','띠의 기운으로 읽는 올해 운세예요.',inner);
+}
+var psychTopic=0;
+function renderPsychList(){
+  $('psychBox').innerHTML=PSYCH.map(function(p,i){
+    return '<button class="listbtn" onclick="psychStart('+i+')">'+p.t+'<span>›</span></button>';
+  }).join('');
+}
+function psychStart(i){
+  psychTopic=i;var p=PSYCH[i];
+  $('psychBox').innerHTML='<div class="bigq" style="font-size:21px">'+p.q+'</div>'+
+   p.opts.map(function(o,j){return '<button class="btn ghost" onclick="psychResult('+j+')">'+o+'</button>'}).join('')+
+   '<button class="btn ghost" onclick="renderPsychList()">다른 주제 보기</button>';
+}
+function psychResult(j){
+  var p=PSYCH[psychTopic],seed='psych'+psychTopic+j+new Date().getDate();
+  var inner=sec(p.t,para(pick(['지금 마음은 겉으로 보이는 것보다 훨씬 단단해요. 선택한 답에서 느껴지는 기운은 “준비된 사람”의 기운입니다. 미뤄 둔 일을 오늘 하나만 끝내면 마음의 속도가 제자리를 찾아요.',
+   '지금 마음은 쉬고 싶다는 신호를 보내고 있어요. 억지로 속도를 내기보다, 좋아하는 것 하나로 오늘을 채우는 편이 운을 되돌려 줍니다.',
+   '지금 마음에는 설렘과 불안이 함께 있어요. 그 두 감정이 공존할 때가 바로 변화의 문턱이에요. 작은 용기 하나가 큰 흐름을 바꿉니다.',
+   '지금 마음은 사람을 향해 열려 있어요. 먼저 건네는 한마디가 뜻밖의 인연과 기회를 불러올 수 있는 날입니다.'],seed)))
+   +sec('🍀 오늘의 한마디',para(pick(DAY_LINES.luck,seed+'k')))
+   +'<button class="btn gold" onclick="renderPsychList()">다른 심리풀이 보기</button>';
+  $('psychBox').innerHTML=resultCard('🧠 '+p.t,p.s,inner);
+}
+var CONSULT={
+ '올해':function(s){return sec('올해의 흐름',para(pick(TOPIC.work,s+'a')))+sec('돈과 사람',para(pick(TOPIC.money,s+'b')))+sec('조언',para('올해는 한 가지 목표를 정해 끝까지 가는 힘이 운을 만듭니다.'))},
+ '돈':function(s){return sec('재물운',para(pick(TOPIC.money,s+'a')))+sec('돈이 모이는 길',para('들어오는 구조를 만드는 것이 먼저예요. 자동 저축과 고정 지출 정리가 올해 재물운의 핵심입니다.'))+sec('조심할 점',para('보증과 동업 돈거래는 문서 없이 하지 마세요.'))},
+ '연애':function(s){return sec('연애운',para(pick(TOPIC.love,s+'a')))+sec('인연의 자리',para(pick(['인연은 일과 가까운 자리에서 와요.','인연은 취미와 배움의 자리에서 와요.','인연은 소개로 닿아요.'],s+'p')))+sec('조언',para('마음의 속도를 상대와 맞추는 것이 이 시기 연애의 비결이에요.'))},
+ '직업':function(s){return sec('직업운',para(pick(TOPIC.work,s+'a')))+sec('움직일 때인가',para(pick(['준비만 마치면 움직여도 좋은 흐름이에요. 다만 계약 조건은 꼼꼼히 보세요.','지금 자리에서 한 단계 올라갈 기회가 먼저 와요. 성급한 이동은 미루는 편이 좋아요.','새 분야를 배우는 투자가 내년 자리로 돌아오는 시기예요.'],s+'b')))},
+ '건강':function(s){return sec('건강운',para(pick(TOPIC.health,s+'a')))+sec('생활 처방',para('잠자는 시간을 일정하게, 식사는 따뜻하게, 걷기는 매일. 이 세 가지가 올해 건강운을 지키는 가장 확실한 방법이에요.'))},
+ '조심':function(s){return sec('조심할 점',para(pick(['말실수가 화를 부르기 쉬운 시기예요. 중요한 자리에서는 한 박자 쉬고 말하세요.','돈거래와 보증을 조심하세요. 가까운 사이일수록 문서를 남기는 것이 서로를 지킵니다.','과로가 탈을 부르는 시기예요. 쉬는 날을 미리 정해 두세요.'],s+'a')))+sec('피하는 법',para('급한 결정은 하루만 미루세요. 그 하루가 운을 지켜 줍니다.'))}};
+function consultResult(topic){
+  if(!loadProfile()){pending='consult';show('input');nextStep(1);return}
+  var q=$('consultQ').value.trim();
+  var seed=seedOf('consult'+topic+q+new Date().getFullYear());
+  var inner='';
+  if(topic==='자유'){
+    if(!q){toast('고민을 적어 주세요');return}
+    inner=sec('질문',para('“'+esc(q)+'”'))
+     +sec('풀이',para(pick(['지금 고민의 핵심은 방향이 아니라 속도예요. 답은 이미 마음속에 있고, 필요한 것은 한 걸음을 내딛는 용기입니다. 올해 흐름은 움직이는 사람에게 운이 붙으니, 작게라도 시작해 보세요.',
+     '이 고민은 혼자 안고 있을수록 커지는 종류예요. 믿을 수 있는 사람에게 털어놓는 순간, 생각지 못한 길과 도움이 함께 나타납니다.',
+     '지금은 기다림이 답인 시기예요. 조급하게 결론 내리면 손해가 생기고, 한 달만 지켜보면 상황이 스스로 정리됩니다. 그 사이 준비만 단단히 하세요.'],seed)))
+     +sec('💰 돈·일',para(pick(TOPIC.money,seed+'m')))
+     +sec('🍀 조언',para(pick(DAY_LINES.luck,seed+'k')));
+  }else{
+    inner=CONSULT[topic](seed);
+  }
+  $('consultBox').innerHTML=resultCard('💬 상담 · '+topic,esc(profile.name)+'님의 사주에 맞춰 풀어 드려요.',inner);
+  $('consultBox').scrollIntoView({behavior:'smooth'});
+}
+function renderMy(){
+  if(loadProfile()){
+    $('myBox').innerHTML='<p class="sub">저장된 사주정보</p>'
+     +'<div class="month"><b>'+esc(profile.name)+'님</b><p>'+profile.y+'년 '+profile.m+'월 '+profile.d+'일 · '+profile.cal+' · '+profile.gender
+     +(profile.h>=0?' · '+BRANCHES[profile.h]+'시':' · 시간 모름')+'</p></div>'
+     +'<button class="btn gold" onclick="openMenu(\'saju\')">내 사주 보기</button>'
+     +'<button class="btn ghost" onclick="if(confirm(\'저장된 정보를 지울까요?\')){localStorage.removeItem(\'sinjeom\');profile=null;renderMy()}">저장 정보 지우기</button>';
+  }else{
+    $('myBox').innerHTML='<p class="sub">아직 저장된 사주정보가 없어요. 한 번 넣어 두면 모든 메뉴에서 이어서 볼 수 있어요.</p>'
+     +'<button class="btn" onclick="editProfile()">사주정보 입력하기</button>';
+  }
+}
+function loginNote(p){toast(p+' 로그인 연결 준비 중이에요. 조금만 기다려 주세요.')}
+function lucky(){
+  var seed=seedOf('lucky')+new Date().toDateString()+Math.random();
+  var nums=[],i=0;
+  while(nums.length<6){var n=hash(seed+i)%45+1;if(nums.indexOf(n)<0)nums.push(n);i++}
+  nums.sort(function(a,b){return a-b});
+  $('balls').innerHTML=nums.map(function(n,i){return '<div class="ball b'+i+'">'+n+'</div>'}).join('');
+}
+var GENERIC={
+ cheonsaeng:['천생복덕운','타고난 복의 그릇을 읽어 드려요.','복덕의 그릇이 넉넉한 편이에요. 젊은 시절보다 중년 이후에 복이 크게 열리는 구조라, 조급해하지 않는 것이 가장 큰 개운법입니다. 사람을 돕는 일이 곧 내 복을 키우는 길이에요.'],
+ salpuri:['살풀이','막힌 기운을 풀어 드려요.','요즘 일이 자꾸 꼬인다면 묵은 기운이 쌓인 신호예요. 집 안 환기와 정리, 오래된 물건 버리기부터 시작하세요. 마음에 걸린 사람에게 먼저 안부를 건네는 것도 살을 푸는 방법입니다.'],
+ amulet:['행운의 부적','오늘의 행운 부적을 뽑아 드려요.','오늘의 부적은 “맑은 물”이에요. 아침에 물 한 잔을 천천히 마시고, 지갑 속 영수증을 정리하세요. 작은 정리가 큰 행운을 부르는 날입니다.'],
+ moving:['이사택일','이사하기 좋은 날을 살펴봐요.','이사운은 방향과 날짜가 함께 맞아야 해요. 손 없는 날 중에서도 내 사주와 맞는 날을 고르는 것이 중요하고, 이사 후 첫날은 집 안을 환하게 밝히고 따뜻한 음식을 먹는 것이 복을 부릅니다.'],
+ career:['취업과 진로','일과 진로의 방향을 읽어 드려요.','진로는 잘하는 것보다 오래 할 수 있는 것에서 답이 나와요. 올해는 실력을 기록으로 남기는 해로 삼으면, 내년 자리와 수입이 함께 달라집니다.'],
+ star:['별자리 운세','태어난 별자리로 읽는 운세예요.','별자리의 기운은 계절의 흐름과 닮아 있어요. 지금은 빛을 모으는 시기이니, 무리한 확장보다 내실을 다질 때 운이 붙습니다.'],
+ season:['태어난 계절운','태어난 계절의 기운을 읽어 드려요.','태어난 계절은 평생 따라다니는 바탕 기운이에요. 그 계절이 돌아올 때마다 운의 흐름이 한 번씩 크게 움직이니, 그 시기를 잘 써 보세요.'],
+ birthfortune:['생년월일 운세','생년월일에 담긴 숫자의 기운이에요.','생년월일의 숫자는 타고난 재능의 방향을 보여 줘요. 반복되는 숫자가 있다면 그 기운이 강하다는 뜻이니, 그 재능을 쓰는 일에서 운이 열립니다.'],
+ pastlife:['전생운','전생의 인연과 업을 가볍게 읽어 드려요.','전생의 인연은 지금 만나는 사람들의 얼굴로 돌아온다고 해요. 유난히 끌리거나 유난히 부딪히는 사람이 있다면, 그 관계에서 배울 것이 남아 있다는 신호입니다.'],
+ birthstone:['탄생석','태어난 달의 보석과 그 기운이에요.','탄생석은 몸에 지니는 작은 부적과 같아요. 태어난 달의 보석 색을 소품으로 가까이하면 마음이 안정되고 운의 흐름이 맑아집니다.'],
+ cookie:['포춘쿠키','오늘의 한마디를 뽑아 드려요.','“기다림 끝에는 반드시 봄이 온다.” 오늘은 조급함을 내려놓고, 눈앞의 작은 일을 정성껏 마무리해 보세요. 그 마무리가 내일의 행운을 엽니다.'],
+ aekun:['액운 방지','액운을 막고 행운을 부르는 법이에요.','액운은 대개 피로와 어지러운 환경에서 자라요. 현관과 침실을 정리하고, 아침 햇빛을 쬐는 것만으로 기운이 달라집니다. 오늘은 붉은 계열 소품 하나가 작은 방패가 돼요.']};
+function genericResult(id){
+  var g=GENERIC[id];if(!g)return;
+  var seed=seedOf(id+new Date().getFullYear());
+  var inner=sec('풀이',para(g[2]))
+   +sec('💰 재물·일',para(pick(TOPIC.money,seed+'m')))
+   +sec('🍀 행운 포인트',para(pick(DAY_LINES.luck,seed+'k')));
+  $('resultBox').innerHTML=resultCard(g[0],g[1],inner);show('result');
+}
+function init(){
+  var now=new Date();
+  $('today').textContent=fmtDate(now);
+  $('ganji').textContent=ganjiOf(now);
+  $('heroDate').textContent='가장 정확한 사주 풀이';
+  $('psychDate').textContent=(now.getMonth()+1)+'월 '+now.getDate()+'일';
+  var tmr=new Date();tmr.setDate(tmr.getDate()+1);
+  $('dayCards').innerHTML=
+   '<button onclick="openMenu(\'today\')"><span class="em">☀️</span><b>오늘의 운세</b><span>'+ganjiOf(now)+'의 기운</span></button>'
+  +'<button onclick="openMenu(\'tomorrow\')"><span class="em">🌅</span><b>내일의 운세</b><span>'+ganjiOf(tmr)+'의 기운</span></button>'
+  +'<button onclick="openMenu(\'pickday\')"><span class="em">📅</span><b>지정일 운세</b><span>궁금한 그날의 기운</span></button>'
+  +'<button onclick="openMenu(\'love\')"><span class="em">💘</span><b>연애운</b><span>마음의 온도 재기</span></button>';
+  $('menuGrid').innerHTML=MENUS.map(function(m){
+    return '<button onclick="openMenu(\''+m.id+'\')"><span class="ic">'+m.ic+'</span>'+m.n+'</button>'}).join('');
+  $('recGrid').innerHTML=REC.map(function(m){
+    return '<button onclick="openMenu(\''+m.id+'\')"><span class="ic">'+m.ic+'</span>'+m.n+'</button>'}).join('');
+  $('psychCards').innerHTML=PSYCH.map(function(p,i){
+    return '<button class="psych '+p.c+'" onclick="openMenu(\'psych\');psychStart('+i+')"><span class="em">🧠</span><b>'+p.t+'</b><span>'+p.s+'</span></button>'}).join('');
+  var tags=['강아지','바다','포도송이','해','뱀','돈','물','이빨','돼지','용','불','하늘'];
+  var tagHtml=tags.map(function(t){return '<button onclick="openMenu(\'dream\');dreamResult(\''+t+'\')">#'+t+'</button>'}).join('');
+  $('dreamTags').innerHTML=tagHtml;$('dreamTags2').innerHTML=tagHtml;
+  $('faceGrid').innerHTML=FACES.map(function(f,i){
+    return '<button class="facebtn" onclick="facePick('+i+')"><div class="face f'+i+'"></div><b>'+f.n+'</b><span class="feat">'+f.feat+'</span><span class="shape">'+f.shape+'</span></button>'}).join('');
+  $('zGrid').innerHTML=ANIMALS.map(function(a,i){
+    return '<button onclick="selectZodiac('+i+')">'+ANIMAL_EM[i]+'<b>'+a+'띠</b></button>'}).join('');
+  var all=MENUS.concat(REC.slice(3)).concat([{id:'love',ic:'💘',n:'연애운'},{id:'consult',ic:'💬',n:'상담'}]);
+  var seen={},list='';
+  all.forEach(function(m){if(seen[m.id])return;seen[m.id]=1;
+    list+='<button class="listbtn" onclick="openMenu(\''+m.id+'\')">'+m.ic+' '+m.n+'<span>›</span></button>'});
+  $('allList').innerHTML=list;
+  fillSelects();lucky();loadProfile();
+  if(profile){$('inName').value=profile.name||'';$('inY').value=profile.y;$('inM').value=profile.m;$('inD').value=profile.d;$('inH').value=profile.h}
+}
+init();
 </script></body></html>
